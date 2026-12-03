@@ -1,614 +1,174 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Theodoros Rodovitis </title> <meta name="author" content="Theodoros Rodovitis"> <meta name="description" content="A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design. "> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Theodoros Rodovitis </title> <meta name="author" content="Theodoros Rodovitis"> <meta name="description" content="Forestry, geospatial analysis, and a wider view of the changing Earth."> <meta name="keywords" content="forestry, geospatial analysis, GIS, remote sensing, Earth observation"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
   :root {
-    --max-content-width: 930px;
+    --max-content-width: 1080px;
   }
-</style> <link rel="stylesheet" href="/lofone1/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/lofone1/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/lofone1/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://lofone1.github.io/lofone1/"> <script src="/lofone1/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/lofone1/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+</style> <link rel="stylesheet" href="/theo_cv/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/theo_cv/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A7%AD&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/theo_cv/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://theorodovitis.github.io/theo_cv/"> <script src="/theo_cv/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/theo_cv/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/lofone1/">About <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/lofone1/blog/">blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/lofone1/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/lofone1/projects/">Projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/lofone1/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/lofone1/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/lofone1/teaching/">teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/lofone1/people/">people </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">submenus </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/lofone1/books/">bookshelf</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/lofone1/blog/">blog</a> </div> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Theodoros</span> Rodovitis </h1> <p class="desc">Forester &amp; Geospatial Analyst | Digital Earth Master's Student</p> </header> <article> <div class="profile float-right"> <figure> <picture> <source class="responsive-img-srcset" srcset="/lofone1/assets/img/prof_pic-480.webp 480w,/lofone1/assets/img/prof_pic-800.webp 800w,/lofone1/assets/img/prof_pic-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/lofone1/assets/img/prof_pic.jpg?v=974957d202f671e4fa6700c04e68deae" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="prof_pic.jpg" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </source></picture> </figure> <div class="more-info"> <p>Greece</p> <p><a href="mailto:theorodovitis@gmail.com">theorodovitis@gmail.com</a></p> </div> </div> <div class="clearfix"> <p>I’m a <strong>forester and geospatial analyst</strong> working at the interface of forestry, spatial analysis, and digital Earth technologies. My experience includes maintaining forest-map accuracy, improving geospatial datasets, analyzing forest boundaries, and interpreting satellite imagery and field observations.</p> <p>I’m currently pursuing the <strong>Copernicus Master in Digital Earth</strong>, an Erasmus Mundus programme delivered by the University of Salzburg (PLUS) and Palacký University Olomouc (UPOL). This builds on my integrated master’s degree in Forestry and Management of Environment and Natural Resources from Democritus University of Thrace.</p> <p>I’m particularly interested in work that combines practical environmental knowledge with GIS, remote sensing, and data-driven approaches to understand and manage natural landscapes, and in contributing to international academic and technical collaboration.</p> <p><strong><a href="/cv/">View my CV</a></strong><br> <strong><a href="/projects/">Explore projects</a></strong> — currently being updated</p> </div> <div class="social"> <div class="contact-icons"> <a href="/lofone1/assets/pdf/example_pdf.pdf" title="Cv pdf"><i class="ai ai-cv"></i></a> <a href="mailto:you@example.com" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://inspirehep.net/authors/1010907" title="Inspirehep id" rel="external nofollow noopener" target="_blank"><i class="ai ai-inspire"></i></a> <a href="/lofone1/feed.xml" title="Rss icon"><i class="fa-solid fa-square-rss"></i></a> <a href="https://scholar.google.com/citations?user=qc6CJjYAAAAJ" title="Scholar userid" rel="external nofollow noopener" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://www.alberteinstein.com/" title="Custom Social" rel="external nofollow noopener" target="_blank"><img src="https://www.alberteinstein.com/wp-content/uploads/2024/03/cropped-favicon-192x192.png" alt="Custom Social"></a> </div> <div class="contact-note">You can even add a little note about which of these is the best way to reach you. </div> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Theodoros Rodovitis. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
+  </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/theo_cv/">About <span class="sr-only">(current)</span> </a> </li> <li class="nav-item active"> <a class="nav-link" href="/theo_cv/">About <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/theo_cv/cv/">CV </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <style type="text/css">
+    :root {
+  --fa-paper: #f4f1e7;
+  --fa-panel: #e8e4d8;
+  --fa-ink: #20342b;
+  --fa-muted: #637168;
+  --fa-line: #d7d1c3;
+  --fa-forest: #1e3b30;
+  --fa-clay: #bd6547;
+  --global-bg-color: var(--fa-paper);
+  --global-text-color: var(--fa-ink);
+  --global-text-color-light: var(--fa-muted);
+  --global-theme-color: var(--fa-clay);
+  --global-hover-color: #99513a;
+  --global-divider-color: var(--fa-line);
+  --global-card-bg-color: #fbf9f2;
+  --global-footer-bg-color: var(--fa-forest);
+  --global-footer-text-color: #edf0e7;
+  --global-footer-link-color: #f4c8ad;
+}
+
+html[data-theme="dark"] {
+  --fa-paper: #141d18;
+  --fa-panel: #1e2b24;
+  --fa-ink: #edf0e7;
+  --fa-muted: #a9b5aa;
+  --fa-line: #36463b;
+  --fa-forest: #19372c;
+  --fa-clay: #e19a76;
+  --global-bg-color: var(--fa-paper);
+  --global-text-color: var(--fa-ink);
+  --global-text-color-light: var(--fa-muted);
+  --global-theme-color: var(--fa-clay);
+  --global-hover-color: #f0ad8b;
+  --global-divider-color: var(--fa-line);
+  --global-card-bg-color: var(--fa-panel);
+  --global-footer-bg-color: #101914;
+  --global-footer-text-color: var(--fa-ink);
+  --global-footer-link-color: #f0ad8b;
+}
+
+body { background: var(--fa-paper); color: var(--fa-ink); }
+.post { max-width: 1080px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+.post-header { display: none; }
+#field-atlas { color: var(--fa-ink); }
+#field-atlas *, #field-atlas *::before, #field-atlas *::after { box-sizing: border-box; }
+#field-atlas a { text-decoration: none; }
+#field-atlas a:focus-visible { outline: 3px solid var(--fa-clay); outline-offset: 4px; }
+
+#field-atlas .atlas-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+  padding: 0.5rem 0 4rem;
+  border-bottom: 1px solid var(--fa-line);
+}
+
+#field-atlas .atlas-kicker, #field-atlas .section-label, #field-atlas .map-meta, #field-atlas .map-scale, #field-atlas .location-label {
+  color: var(--fa-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+#field-atlas .atlas-kicker { display: flex; align-items: center; gap: 0.65rem; margin: 0 0 1.4rem; }
+#field-atlas .atlas-kicker::before { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--fa-clay); content: ""; }
+#field-atlas .atlas-name {
+  margin: 0 0 1.15rem;
+  color: var(--fa-ink);
+  font: 400 clamp(3.2rem, 7vw, 6.15rem)/0.91 Georgia, "Times New Roman", serif;
+  letter-spacing: -0.065em;
+}
+#field-atlas .atlas-name span { display: block; color: var(--fa-clay); font-style: italic; }
+#field-atlas .atlas-role { margin: 0 0 1.4rem; color: var(--fa-muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; line-height: 1.8; text-transform: uppercase; }
+#field-atlas .atlas-lede { max-width: 34rem; margin: 0; color: var(--fa-ink); font: 400 clamp(1.25rem, 2.2vw, 1.65rem)/1.45 Georgia, "Times New Roman", serif; }
+
+#field-atlas .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 2rem 0 2.2rem; }
+#field-atlas .button { display: inline-flex; align-items: center; gap: 0.65rem; min-height: 2.9rem; padding: 0.75rem 1.1rem; border: 1px solid var(--fa-forest); font-size: 0.83rem; font-weight: 700; transition: 160ms ease; }
+#field-atlas .button:hover { transform: translateY(-2px); }
+#field-atlas .button-primary { background: var(--fa-forest); color: #fbf8ef; }
+#field-atlas .button-primary:hover { border-color: var(--fa-clay); background: var(--fa-clay); color: #fffaf3; }
+#field-atlas .button-secondary { border-color: var(--fa-line); color: var(--fa-ink); }
+#field-atlas .button-secondary:hover { border-color: var(--fa-clay); color: var(--fa-clay); }
+
+#field-atlas .location { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; padding-top: 1.1rem; border-top: 1px solid var(--fa-line); }
+#field-atlas .location strong { color: var(--fa-ink); font-size: 0.9rem; }
+#field-atlas .location-label { font-size: 0.62rem; }
+
+#field-atlas .map-card { position: relative; min-height: 430px; margin: 0; overflow: hidden; border-radius: 3px; background: var(--fa-forest); color: #f5f0e2; }
+#field-atlas .map-meta { position: absolute; z-index: 1; top: 1.2rem; right: 1.25rem; left: 1.25rem; display: flex; justify-content: space-between; color: #c4cfbd; font-size: 0.62rem; }
+#field-atlas .map-card svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#field-atlas .contour { fill: none; stroke: #b5c5a5; stroke-width: 1.15; opacity: 0.68; vector-effect: non-scaling-stroke; }
+#field-atlas .contour-accent { stroke: #d48a63; opacity: 0.82; }
+#field-atlas .map-marker { fill: #f0c58f; stroke: #1e3b30; stroke-width: 6; vector-effect: non-scaling-stroke; }
+#field-atlas .map-caption { position: absolute; right: 1.3rem; bottom: 3.35rem; left: 1.3rem; display: flex; flex-direction: column; gap: 0.45rem; }
+#field-atlas .map-caption span { color: #c4cfbd; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+#field-atlas .map-caption strong { color: #fff8e9; font: 400 clamp(1.9rem, 3.4vw, 2.6rem)/1.05 Georgia, "Times New Roman", serif; }
+#field-atlas .map-scale { position: absolute; right: 1.3rem; bottom: 1.25rem; left: 1.3rem; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.75rem; color: #c4cfbd; font-size: 0.58rem; }
+#field-atlas .map-scale span:nth-child(2) { height: 1px; background: linear-gradient(90deg, #d48a63, #b5c5a5); }
+
+#field-atlas .intro, #field-atlas .section-heading { display: grid; grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: end; }
+#field-atlas .intro { padding: 4rem 0; border-bottom: 1px solid var(--fa-line); }
+#field-atlas .section-label { display: block; margin: 0 0 1rem; color: var(--fa-clay); }
+#field-atlas .intro h2, #field-atlas .section h2, #field-atlas .contact h2 {
+  margin: 0; color: var(--fa-ink); font: 400 clamp(2rem, 4vw, 3rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -0.04em;
+}
+#field-atlas .intro-copy p { margin: 0 0 1rem; color: var(--fa-muted); font-size: 1rem; line-height: 1.8; }
+#field-atlas .intro-copy p:last-child { margin-bottom: 0; }
+#field-atlas .section { padding: 4rem 0; border-bottom: 1px solid var(--fa-line); }
+#field-atlas .section-heading { margin-bottom: 2.4rem; }
+#field-atlas .section-note { max-width: 32rem; margin: 0; color: var(--fa-muted); line-height: 1.7; }
+
+#field-atlas .timeline { display: grid; grid-template-columns: minmax(160px, 0.8fr) minmax(0, 1.2fr); gap: 1rem clamp(2rem, 5vw, 5rem); padding: 1.5rem 0; border-top: 1px solid var(--fa-line); }
+#field-atlas .timeline:last-child { border-bottom: 1px solid var(--fa-line); }
+#field-atlas .timeline-date { color: var(--fa-clay); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+#field-atlas .timeline-place { display: block; margin-top: 0.4rem; color: var(--fa-muted); font-size: 0.84rem; font-weight: 400; letter-spacing: 0; text-transform: none; }
+#field-atlas .timeline h3, #field-atlas .study h3, #field-atlas .method h3 { margin: 0 0 0.45rem; color: var(--fa-ink); font: 400 1.45rem/1.2 Georgia, "Times New Roman", serif; }
+#field-atlas .organization { margin: 0 0 0.9rem; color: var(--fa-muted); font-size: 0.88rem; font-weight: 700; }
+#field-atlas .detail { margin: 0 0 0.5rem; color: var(--fa-muted); font-size: 0.96rem; line-height: 1.7; }
+
+#field-atlas .study-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+#field-atlas .study { padding: 1.5rem; border: 1px solid var(--fa-line); background: var(--fa-panel); }
+#field-atlas .study-date { display: block; margin-bottom: 1.5rem; color: var(--fa-clay); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+#field-atlas .study p, #field-atlas .method p { margin: 0; color: var(--fa-muted); font-size: 0.9rem; line-height: 1.65; }
+#field-atlas .methods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--fa-line); border-bottom: 1px solid var(--fa-line); }
+#field-atlas .method { min-height: 145px; padding: 1.3rem 1.3rem 1.3rem 0; }
+#field-atlas .method + .method { padding-left: 1.3rem; border-left: 1px solid var(--fa-line); }
+#field-atlas .method-number { color: var(--fa-clay); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; }
+#field-atlas .method h3 { margin-top: 0.7rem; }
+
+#field-atlas .contact { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-top: 4rem; padding: 2.2rem; background: var(--fa-forest); color: #f5f0e2; }
+#field-atlas .contact .section-label { color: #d48a63; }
+#field-atlas .contact h2 { max-width: 30rem; color: #fff8e9; }
+#field-atlas .contact p { margin: 0.8rem 0 0; color: #d4dfd1; line-height: 1.65; }
+#field-atlas .contact-link { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 0.75rem; padding: 0.9rem 1.1rem; border: 1px solid #d6e0d0; color: #fff8e9; font-size: 0.85rem; font-weight: 700; }
+#field-atlas .contact-links { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+#field-atlas .contact-link:hover { border-color: #d48a63; color: #f0bd9b; }
+#field-atlas .contact-link--quiet { border-color: #698074; color: #d4dfd1; }
+
+@media (max-width: 760px) {
+  .post { padding-top: 2rem; }
+  #field-atlas .atlas-hero, #field-atlas .intro, #field-atlas .section-heading { grid-template-columns: 1fr; }
+  #field-atlas .atlas-hero { gap: 2.5rem; }
+  #field-atlas .section-note { justify-self: start; }
+  #field-atlas .map-card { min-height: 360px; }
+  #field-atlas .contact { align-items: flex-start; flex-direction: column; }
+}
+
+@media (max-width: 540px) {
+  .post { padding-right: 1rem; padding-left: 1rem; }
+  #field-atlas .study-grid, #field-atlas .methods { grid-template-columns: 1fr; }
+  #field-atlas .method { min-height: auto; padding: 1.2rem 0; }
+  #field-atlas .method + .method { padding-left: 0; border-top: 1px solid var(--fa-line); border-left: 0; }
+  #field-atlas .contact { padding: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { #field-atlas .button { transition: none; } }
+
+  </style> <div class="post"> <header class="post-header"> <h1 class="post-title">About</h1> <p class="post-description">Forestry, geospatial analysis, and a wider view of the changing Earth.</p> </header> <article> <div id="field-atlas"> <section class="atlas-hero" aria-labelledby="atlas-name"> <div> <p class="atlas-kicker">LANDSCAPES · DATA · DECISIONS</p> <h1 class="atlas-name" id="atlas-name">Theodoros <span>Rodovitis</span> </h1> <p class="atlas-role">Forester <span aria-hidden="true">·</span> Geospatial analyst <span aria-hidden="true">·</span> Digital Earth MSc student</p> <p class="atlas-lede">I work between field observations, forest mapping, and satellite imagery to make landscape data clearer and more useful.</p> <div class="actions"> <a class="button button-primary" href="/theo_cv/cv/">Explore my CV <span aria-hidden="true">↗</span></a> <a class="button button-secondary" href="mailto:theorodovitis@gmail.com">Get in touch</a> </div> <div class="location"> <span class="location-label">Based in</span><strong>Greece</strong> <span class="location-label">Working across</span><strong>Forestry · GIS · Earth observation</strong> </div> </div> <figure class="map-card" role="img" aria-label="Original topographic line art representing the connection between field observations and satellite imagery."> <div class="map-meta"> <span>FIELD TO ORBIT</span><span>FIELD NOTE / 01</span> </div> <svg viewbox="0 0 640 520" preserveaspectratio="xMidYMid slice" aria-hidden="true" focusable="false"> <path class="contour" d="M-50 118 C20 55 74 42 122 70 C167 96 165 145 121 171 C72 201 16 188 -17 231 C-44 266 -19 318 39 333 C101 350 138 318 162 277 C190 229 242 219 281 249 C326 284 309 344 269 371 C224 402 171 395 152 441 C135 482 178 527 236 530"></path> <path class="contour" d="M-32 145 C28 91 77 77 112 99 C149 122 146 154 110 178 C68 206 20 203 -1 239 C-21 273 4 305 47 317 C92 330 122 301 144 266 C171 223 236 198 286 230 C343 267 333 336 291 375 C249 414 195 417 183 450 C171 484 212 515 259 522"></path> <path class="contour" d="M-12 170 C37 128 79 113 105 130 C131 147 126 168 96 189 C61 214 27 221 15 249 C1 280 26 297 57 302 C88 307 109 282 132 251 C163 207 230 179 289 210 C350 242 355 321 313 370 C275 414 225 436 215 460 C203 489 238 512 282 516"></path> <path class="contour" d="M332 -35 C382 2 405 45 383 88 C361 130 310 143 300 180 C291 217 334 240 377 228 C425 215 438 168 475 144 C518 116 576 134 601 176 C627 218 599 260 561 279 C525 297 481 293 460 329 C439 366 469 397 515 400 C565 403 606 379 663 397"></path> <path class="contour" d="M356 -36 C405 -3 424 37 404 74 C384 112 340 126 327 164 C314 201 347 222 385 213 C428 203 451 155 486 135 C521 115 564 129 586 164 C609 199 589 236 552 257 C517 277 471 281 444 316 C413 356 446 385 492 386 C543 387 598 365 659 378"></path> <path class="contour" d="M378 -40 C423 -10 443 27 425 62 C407 97 367 111 352 148 C337 183 361 204 395 198 C434 191 462 146 494 127 C526 108 554 126 571 154 C589 183 577 215 544 238 C507 263 460 269 428 303 C392 341 421 370 472 373 C527 376 584 353 654 359"></path> <path class="contour contour-accent" d="M328 254 C365 220 408 208 439 228 C472 249 463 286 429 306 C393 327 351 321 332 354 C314 385 336 411 374 415 C421 420 450 393 481 383 C516 371 547 390 551 419 C555 446 528 464 493 469 C453 474 418 456 391 476 C364 496 372 528 406 548"></path> <path class="contour" d="M353 267 C383 242 414 235 436 250 C459 266 451 289 425 305 C397 323 362 326 346 353 C330 379 349 397 379 401 C417 406 447 383 478 371 C506 360 526 375 531 398 C536 421 514 439 484 444 C448 450 413 436 385 453 C356 470 356 505 392 534"></path> <path class="contour" d="M373 279 C397 260 421 259 435 272 C448 284 440 298 420 311 C399 325 374 332 359 354 C346 375 362 385 386 388 C416 392 446 371 475 360 C496 352 511 364 514 383 C518 401 500 414 476 419 C445 425 410 416 380 433 C348 452 341 490 377 520"></path> <path class="contour contour-accent" d="M60 385 C106 350 155 350 187 376 C220 403 208 441 172 460 C136 480 91 471 68 498 C48 522 60 551 92 565"></path> <path class="contour" d="M80 399 C117 373 153 371 177 391 C198 410 189 434 161 450 C131 468 99 466 79 487 C61 507 70 532 101 548"></path> <circle class="map-marker" cx="359" cy="266" r="7"></circle> </svg> <figcaption class="map-caption"><span>Field knowledge, spatial perspective</span><strong>From ground<br>to the wider view.</strong></figcaption> <div class="map-scale"> <span>FIELD</span><span></span><span>ORBIT</span> </div> </figure> </section> <section class="intro" aria-labelledby="perspective"> <div> <p class="section-label">01 / PERSPECTIVE</p> <h2 id="perspective">Grounded in place.<br>Curious about change.</h2> </div> <div class="intro-copy"> <p>My training in forestry taught me to understand landscapes through both maps and field observation. Geospatial analysis lets me connect that ground-level knowledge with broader patterns seen in spatial data and satellite imagery.</p> <p>I am currently pursuing the <strong>Copernicus Master in Digital Earth</strong>, an Erasmus Mundus programme delivered by the University of Salzburg and Palacký University Olomouc. Before that, I completed an integrated master’s degree in Forestry and Management of Environment and Natural Resources at Democritus University of Thrace.</p> <p>I am especially interested in bringing practical environmental knowledge together with GIS, remote sensing, and data-driven methods to understand and manage natural landscapes, and to contribute to international academic and technical collaboration.</p> </div> </section> <section class="section" id="experience" aria-labelledby="experience-title"> <div class="section-heading"> <div> <p class="section-label">02 / EXPERIENCE</p> <h2 id="experience-title">Work shaped by place.</h2> </div> <p class="section-note">A practice built around spatial data, field checks, and careful attention to landscape boundaries.</p> </div> <article class="timeline"> <div class="timeline-date">2023 — 2026<span class="timeline-place">Edessa, Greece</span> </div> <div> <h3>Forester &amp; GIS Analyst</h3> <p class="organization">Pella Forestry Directorate · Land Registry Department</p> <p class="detail">Maintained and improved forest-map accuracy through spatial analysis and data correction.</p> <p class="detail">Updated geospatial datasets and analyzed forest boundaries using field assessments and satellite imagery.</p> </div> </article> <article class="timeline"> <div class="timeline-date">2019<span class="timeline-place">Edessa, Greece</span> </div> <div> <h3>Forestry Intern</h3> <p class="organization">Pella Development S.A. OTA</p> <p class="detail">Completed a forestry internship.</p> </div> </article> </section> <section class="section" id="education" aria-labelledby="education-title"> <div class="section-heading"> <div> <p class="section-label">03 / EDUCATION</p> <h2 id="education-title">Learning the Earth at multiple scales.</h2> </div> <p class="section-note">Forestry training followed by an Erasmus Mundus master’s programme in Digital Earth.</p> </div> <div class="study-grid"> <article class="study"><span class="study-date">2026 — Present</span><h3>Copernicus Master in Digital Earth</h3> <p>Erasmus Mundus programme · University of Salzburg (PLUS) and Palacký University Olomouc (UPOL)</p></article> <article class="study"><span class="study-date">2015 — 2022</span><h3>Integrated Master’s in Forestry</h3> <p>Forestry and Management of Environment and Natural Resources · Democritus University of Thrace</p></article> </div> </section> <section class="section" id="methods" aria-labelledby="methods-title"> <div class="section-heading"> <div> <p class="section-label">04 / METHODS</p> <h2 id="methods-title">Tools for reading landscapes.</h2> </div> <p class="section-note">Practical GIS, Earth observation, and field methods used across forestry work.</p> </div> <div class="methods"> <article class="method"><span class="method-number">01</span><h3>Map</h3> <p>ArcGIS Pro · ArcMap · QGIS · Forest mapping</p></article> <article class="method"><span class="method-number">02</span><h3>Observe</h3> <p>Satellite imagery · Forest-boundary analysis · Field assessment</p></article> <article class="method"><span class="method-number">03</span><h3>Improve</h3> <p>Spatial data correction · Geospatial data validation · GIS analysis</p></article> </div> </section> <section class="contact" aria-labelledby="contact-title"> <div> <p class="section-label">NEXT CONVERSATION</p> <h2 id="contact-title">Let’s map the next question.</h2> <p>For research, geospatial, or environmental collaboration, get in touch.</p> </div> <div class="contact-links"> <a class="contact-link" href="mailto:theorodovitis@gmail.com">Email Theodoros <span aria-hidden="true">↗</span></a><a class="contact-link contact-link--quiet" href="https://github.com/theorodovitis" rel="noopener" target="_blank">GitHub profile <span aria-hidden="true">↗</span></a> </div> </section> </div> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Theodoros Rodovitis. Theodoros Rodovitis · Forestry, geospatial analysis, and Earth observation. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
-</script> <script src="/lofone1/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/lofone1/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/lofone1/assets/al_math/js/mathjax-setup.js"></script> <script src="/lofone1/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/lofone1/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/lofone1/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/lofone1/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/lofone1/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/lofone1/assets/al_img_tools/js/zoom.js"></script> <script defer src="/lofone1/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+</script> <script src="/theo_cv/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script src="/theo_cv/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/theo_cv/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/theo_cv/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/theo_cv/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/theo_cv/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/theo_cv/assets/al_img_tools/js/zoom.js"></script> <script defer src="/theo_cv/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
     addBackToTop();
-  </script> <script type="module" src="/lofone1/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/lofone1/assets/al_search/js/search-setup.js"></script> <script>
-// get the ninja-keys element
-const ninja = document.querySelector('ninja-keys');
-
-// add the home and posts menu items
-ninja.data = [{
-    id: "nav-about",
-    title: "About",
-    section: "Navigation",
-    handler: () => {
-      window.location.href = "/lofone1/";
-    },
-  },{id: "nav-blog",
-          title: "blog",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/lofone1/blog/";
-          },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "publications by categories in reversed chronological order. generated by jekyll-scholar.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/lofone1/publications/";
-          },
-        },{id: "nav-projects",
-          title: "Projects",
-          description: "A growing portfolio of forestry, GIS, and Digital Earth work.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/lofone1/projects/";
-          },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/lofone1/repositories/";
-          },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/lofone1/cv/";
-          },
-        },{id: "nav-teaching",
-          title: "teaching",
-          description: "Course materials, schedules, and resources for classes taught.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/lofone1/teaching/";
-          },
-        },{id: "nav-people",
-          title: "people",
-          description: "members of the lab or group",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/lofone1/people/";
-          },
-        },{id: "dropdown-bookshelf",
-              title: "bookshelf",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/lofone1/books/";
-              },
-            },{id: "dropdown-blog",
-              title: "blog",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/lofone1/blog/";
-              },
-            },{id: "post-a-post-with-marimo-snippets",
-        
-          title: "a post with marimo snippets",
-        
-        description: "running Python in the browser with marimo",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2025/marimo/";
-          
-        },
-      },{id: "post-a-post-with-plotly-js",
-        
-          title: "a post with plotly.js",
-        
-        description: "this is what included plotly.js code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2025/plotly/";
-          
-        },
-      },{id: "post-a-post-with-image-galleries",
-        
-          title: "a post with image galleries",
-        
-        description: "this is what included image galleries could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/photo-gallery/";
-          
-        },
-      },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
-        
-          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
-        section: "Posts",
-        handler: () => {
-          
-            window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
-          
-        },
-      },{id: "post-a-post-with-tabs",
-        
-          title: "a post with tabs",
-        
-        description: "this is what included tabs in a post could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/tabs/";
-          
-        },
-      },{id: "post-a-post-with-typograms",
-        
-          title: "a post with typograms",
-        
-        description: "this is what included typograms code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/typograms/";
-          
-        },
-      },{id: "post-a-post-that-can-be-cited",
-        
-          title: "a post that can be cited",
-        
-        description: "this is what a post that can be cited looks like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/post-citation/";
-          
-        },
-      },{id: "post-a-post-with-pseudo-code",
-        
-          title: "a post with pseudo code",
-        
-        description: "this is what included pseudo code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/pseudocode/";
-          
-        },
-      },{id: "post-a-post-with-code-diff",
-        
-          title: "a post with code diff",
-        
-        description: "this is how you can display code diffs",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/code-diff/";
-          
-        },
-      },{id: "post-a-post-with-advanced-image-components",
-        
-          title: "a post with advanced image components",
-        
-        description: "this is what advanced image components could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/advanced-images/";
-          
-        },
-      },{id: "post-a-post-with-vega-lite",
-        
-          title: "a post with vega lite",
-        
-        description: "this is what included vega lite code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/vega-lite/";
-          
-        },
-      },{id: "post-a-post-with-geojson",
-        
-          title: "a post with geojson",
-        
-        description: "this is what included geojson code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/geojson-map/";
-          
-        },
-      },{id: "post-a-post-with-echarts",
-        
-          title: "a post with echarts",
-        
-        description: "this is what included echarts code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/echarts/";
-          
-        },
-      },{id: "post-a-post-with-chart-js",
-        
-          title: "a post with chart.js",
-        
-        description: "this is what included chart.js code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2024/chartjs/";
-          
-        },
-      },{id: "post-a-post-with-tikzjax",
-        
-          title: "a post with TikZJax",
-        
-        description: "this is what included TikZ code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/tikzjax/";
-          
-        },
-      },{id: "post-a-post-with-bibliography",
-        
-          title: "a post with bibliography",
-        
-        description: "an example of a blog post with bibliography",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/post-bibliography/";
-          
-        },
-      },{id: "post-a-post-with-jupyter-notebook",
-        
-          title: "a post with jupyter notebook",
-        
-        description: "an example of a blog post with jupyter notebook",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/jupyter-notebook/";
-          
-        },
-      },{id: "post-a-post-with-custom-blockquotes",
-        
-          title: "a post with custom blockquotes",
-        
-        description: "an example of a blog post with custom blockquotes",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/custom-blockquotes/";
-          
-        },
-      },{id: "post-a-post-with-table-of-contents-on-a-sidebar",
-        
-          title: "a post with table of contents on a sidebar",
-        
-        description: "an example of a blog post with table of contents on a sidebar",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/sidebar-table-of-contents/";
-          
-        },
-      },{id: "post-a-post-with-audios",
-        
-          title: "a post with audios",
-        
-        description: "this is what included audios could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/audios/";
-          
-        },
-      },{id: "post-a-post-with-videos",
-        
-          title: "a post with videos",
-        
-        description: "this is what included videos could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/videos/";
-          
-        },
-      },{id: "post-displaying-beautiful-interactive-tables",
-        
-          title: "displaying beautiful interactive tables",
-        
-        description: "an example of how to use interactive tables in al-folio",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/tables/";
-          
-        },
-      },{id: "post-a-post-with-table-of-contents",
-        
-          title: "a post with table of contents",
-        
-        description: "an example of a blog post with table of contents",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2023/table-of-contents/";
-          
-        },
-      },{id: "post-a-post-with-giscus-comments",
-        
-          title: "a post with giscus comments",
-        
-        description: "an example of a blog post with giscus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2022/giscus-comments/";
-          
-        },
-      },{id: "post-یک-نوشتهٔ-راست-چین",
-        
-          title: "یک نوشتهٔ راست‌چین",
-        
-        description: "نمونه‌ای از پشتیبانی زبان‌های راست‌چین",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2022/rtl/";
-          
-        },
-      },{id: "post-displaying-external-posts-on-your-al-folio-blog",
-        
-          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "",
-        section: "Posts",
-        handler: () => {
-          
-            window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
-          
-        },
-      },{id: "post-a-post-with-redirect",
-        
-          title: "a post with redirect",
-        
-        description: "you can also redirect to assets like pdf",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/assets/pdf/example_pdf.pdf";
-          
-        },
-      },{id: "post-a-post-with-diagrams",
-        
-          title: "a post with diagrams",
-        
-        description: "an example of a blog post with diagrams",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2021/diagrams/";
-          
-        },
-      },{id: "post-a-distill-style-blog-post",
-        
-          title: "a distill-style blog post",
-        
-        description: "an example of a distill-style blog post and main elements",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2021/distill/";
-          
-        },
-      },{id: "post-a-post-with-twitter",
-        
-          title: "a post with twitter",
-        
-        description: "an example of a blog post with twitter",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2020/twitter/";
-          
-        },
-      },{id: "post-a-post-with-disqus-comments",
-        
-          title: "a post with disqus comments",
-        
-        description: "an example of a blog post with disqus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2015/disqus-comments/";
-          
-        },
-      },{id: "post-a-post-with-math",
-        
-          title: "a post with math",
-        
-        description: "an example of a blog post with some math",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2015/math/";
-          
-        },
-      },{id: "post-a-post-with-code",
-        
-          title: "a post with code",
-        
-        description: "an example of a blog post with some code",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2015/code/";
-          
-        },
-      },{id: "post-a-post-with-images",
-        
-          title: "a post with images",
-        
-        description: "this is what included images could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2015/images/";
-          
-        },
-      },{id: "post-a-post-with-formatting-and-links",
-        
-          title: "a post with formatting and links",
-        
-        description: "march & april, looking forward to summer",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/lofone1/blog/2015/formatting-and-links/";
-          
-        },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/lofone1/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/lofone1/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
-          description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/lofone1/projects/9_project/";
-            },},{id: "teachings-data-science-fundamentals",
-          title: 'Data Science Fundamentals',
-          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/lofone1/teachings/data-science-fundamentals/";
-            },},{id: "teachings-introduction-to-machine-learning",
-          title: 'Introduction to Machine Learning',
-          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/lofone1/teachings/introduction-to-machine-learning/";
-            },},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/lofone1/assets/pdf/example_pdf.pdf", "_blank");
-        },
-      },{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
-        },
-      },{
-        id: 'social-inspire',
-        title: 'Inspire HEP',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://inspirehep.net/authors/1010907", "_blank");
-        },
-      },{
-        id: 'social-rss',
-        title: 'RSS Feed',
-        section: 'Socials',
-        handler: () => {
-          window.open("/lofone1/feed.xml", "_blank");
-        },
-      },{
-        id: 'social-scholar',
-        title: 'Google Scholar',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-custom_social',
-        title: 'Custom_social',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.alberteinstein.com/", "_blank");
-        },
-      },{
-      id: 'light-theme',
-      title: 'Change theme to light',
-      description: 'Change the theme of the site to Light',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("light");
-      },
-    },
-    {
-      id: 'dark-theme',
-      title: 'Change theme to dark',
-      description: 'Change the theme of the site to Dark',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("dark");
-      },
-    },
-    {
-      id: 'system-theme',
-      title: 'Use system default theme',
-      description: 'Change the theme of the site to System Default',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("system");
-      },
-    },];
-
-</script> <script src="/lofone1/assets/al_search/js/shortcut-key.js"></script> </body> </html>
+  </script> </body> </html>

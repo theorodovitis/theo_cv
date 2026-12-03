@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://lofone1.github.io/lofone1/sitemap.xml
+Sitemap: https://theorodovitis.github.io/theo_cv/sitemap.xml
