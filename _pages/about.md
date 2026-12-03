@@ -212,7 +212,7 @@ _styles: |
     <div class="intro-copy">
       <p>My training in forestry taught me to understand landscapes through both maps and field observation. Geospatial analysis lets me connect that ground-level knowledge with broader patterns seen in spatial data and satellite imagery.</p>
       <p>I am currently pursuing the <strong>Copernicus Master in Digital Earth</strong>, an Erasmus Mundus programme delivered by the University of Salzburg and Palacký University Olomouc. Before that, I completed an integrated master’s degree in Forestry and Management of Environment and Natural Resources at Democritus University of Thrace.</p>
-      <p>I am especially interested in combining practical environmental knowledge with GIS, remote sensing, and data-driven approaches to understand natural landscapes and understand and manage natural landscapes, and to contribute to international academic and technical collaboration.</p>
+      <p>I am especially interested in bringing practical environmental knowledge together with GIS, remote sensing, and data-driven methods to understand and manage natural landscapes, and to contribute to international academic and technical collaboration.</p>
     </div>
   </section>
 
