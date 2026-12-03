@@ -167,7 +167,6 @@ _styles: |
   @media (prefers-reduced-motion: reduce) { #field-atlas .button { transition: none; } }
 ---
 
-<!-- prettier-ignore -->
 <div id="field-atlas">
   <section class="atlas-hero" aria-labelledby="atlas-name">
     <div>
@@ -204,6 +203,7 @@ _styles: |
       <figcaption class="map-caption"><span>Field knowledge, spatial perspective</span><strong>From ground<br>to the wider view.</strong></figcaption>
       <div class="map-scale"><span>FIELD</span><span></span><span>ORBIT</span></div>
     </figure>
+
   </section>
 
   <section class="intro" aria-labelledby="perspective">
