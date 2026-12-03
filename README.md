@@ -18,7 +18,7 @@ A professional home for my work in forestry, geospatial analysis, and Earth obse
 3. Open a pull request to review the changes.
 4. Merge when the draft is ready. GitHub Pages then rebuilds and publishes the website.
 
-Changes to the CV data on `main` also trigger the RenderCV workflow, which creates PDF files in `assets/rendercv/rendercv_output/`.
+Changes to the CV data on `main` trigger the RenderCV workflow. The current CV data fails RenderCV validation, so there is no generated personal PDF or download link yet. The HTML CV remains available on the site; we can add a PDF link after the data validates and the workflow produces a personal file.
 
 ## About the site
 
