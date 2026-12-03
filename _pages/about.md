@@ -3,7 +3,7 @@ layout: page
 title: About
 permalink: /
 description: Forestry, geospatial analysis, and a wider view of the changing Earth.
-nav: true
+nav: false
 nav_order: 1
 _styles: |
   :root {
