@@ -3,9 +3,8 @@ cv:
   label: Forester & Geospatial Analyst
   email: theorodovitis@gmail.com
   location: Greece
-  image: prof_pic.jpg
   summary: >-
-    Forester and GIS analyst with professional experience maintaining and improving forest-map accuracy through spatial data correction, GIS analysis, field assessments, and satellite imagery. Currently pursuing the Copernicus Master in Digital Earth through the Erasmus Mundus programme.
+    Forester and geospatial analyst with experience in forest mapping, geospatial data quality, GIS analysis, field assessment, and satellite imagery. Currently pursuing the Copernicus Master in Digital Earth, an Erasmus Mundus programme delivered by the University of Salzburg and Palacký University Olomouc.
 
   social_networks: []
 
@@ -19,7 +18,7 @@ cv:
         summary: Land Registry Department
         highlights:
           - Maintained and improved forest-map accuracy across the Directorate's jurisdiction through GIS analysis and spatial data correction.
-          - Updated geospatial datasets and analyzed forest boundaries and features using field assessments and satellite imagery.
+          - Updated geospatial datasets and analyzed forest boundaries using field assessments and satellite imagery.
 
       - company: Pella Development S.A. OTA
         position: Forestry Intern
@@ -50,11 +49,11 @@ cv:
           - EQF level 7
 
     Skills:
-      - name: GIS & geospatial analysis
-        keywords: ArcGIS Pro, ArcMap, QGIS, Spatial data correction, Forest mapping, Spatial analysis, Satellite imagery, Field assessment
+      - name: Geospatial analysis
+        keywords: ArcGIS Pro, ArcMap, QGIS, Forest mapping, Spatial analysis, Spatial data correction
 
-      - name: Microsoft Office & communication
-        keywords: Microsoft Word, Microsoft Excel, Microsoft PowerPoint, Microsoft Access, Email, Google Meet, Zoom, Skype
+      - name: Earth observation & field methods
+        keywords: Satellite imagery, Field assessment, Forest boundary analysis, Geospatial data validation
 
     Languages:
       - name: Greek
