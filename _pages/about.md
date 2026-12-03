@@ -166,6 +166,8 @@ _styles: |
 
   @media (prefers-reduced-motion: reduce) { #field-atlas .button { transition: none; } }
 ---
+
+<!-- prettier-ignore -->
 <div id="field-atlas">
   <section class="atlas-hero" aria-labelledby="atlas-name">
     <div>
