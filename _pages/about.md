@@ -184,8 +184,14 @@ _styles: |
       </div>
     </div>
 
-    <figure class="map-card" role="img" aria-label="Original topographic line art representing the connection between field observations and satellite imagery.">
+    <figure class="map-card" aria-labelledby="portrait-caption"> 
       <div class="map-meta"><span>FIELD TO ORBIT</span><span>FIELD NOTE / 01</span></div>
+      <div class="portrait-frame">
+  <img
+    src="{{ '/assets/img/photo.jpg' | relative_url }}"
+    alt="Portrait of Theodoros Rodovitis"
+  />
+</div>
       <svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
         <path class="contour" d="M-50 118 C20 55 74 42 122 70 C167 96 165 145 121 171 C72 201 16 188 -17 231 C-44 266 -19 318 39 333 C101 350 138 318 162 277 C190 229 242 219 281 249 C326 284 309 344 269 371 C224 402 171 395 152 441 C135 482 178 527 236 530" />
         <path class="contour" d="M-32 145 C28 91 77 77 112 99 C149 122 146 154 110 178 C68 206 20 203 -1 239 C-21 273 4 305 47 317 C92 330 122 301 144 266 C171 223 236 198 286 230 C343 267 333 336 291 375 C249 414 195 417 183 450 C171 484 212 515 259 522" />
@@ -200,10 +206,33 @@ _styles: |
         <path class="contour" d="M80 399 C117 373 153 371 177 391 C198 410 189 434 161 450 C131 468 99 466 79 487 C61 507 70 532 101 548" />
         <circle class="map-marker" cx="359" cy="266" r="7" />
       </svg>
-      <figcaption class="map-caption"><span>Field knowledge, spatial perspective</span><strong>From ground<br>to the wider view.</strong></figcaption>
+      <figcaption class="map-caption" id="portrait-caption"><span>Field knowledge, spatial perspective</span><strong>From ground<br>to the wider view.</strong></figcaption>
       <div class="map-scale"><span>FIELD</span><span></span><span>ORBIT</span></div>
     </figure>
+#field-atlas .portrait-frame {
+  position: absolute;
+  z-index: 1;
+  inset: 3.5rem 2rem 5.25rem;
+  overflow: hidden;
+  border: 1px solid rgba(245, 240, 226, 0.62);
+  border-radius: 48% 48% 3px 3px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+}
 
+#field-atlas .portrait-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  filter: saturate(0.86);
+}
+
+#field-atlas .map-meta,
+#field-atlas .map-caption,
+#field-atlas .map-scale {
+  z-index: 2;
+}
   </section>
 
   <section class="intro" aria-labelledby="perspective">
