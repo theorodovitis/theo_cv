@@ -134,7 +134,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Field Notes
-blog_description: Notes on forests, geography, and the changing Earth
+blog_description: Notes on forests, spatial analysis, and Earth observation
 permalink: /blog/:year/:title/
 lsi: false
 
