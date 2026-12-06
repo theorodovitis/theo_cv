@@ -108,8 +108,60 @@ _styles: |
   #field-atlas .map-scale { position: absolute; right: 1.3rem; bottom: 1.25rem; left: 1.3rem; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.75rem; color: #c4cfbd; font-size: 0.58rem; }
   #field-atlas .map-scale span:nth-child(2) { height: 1px; background: linear-gradient(90deg, #d48a63, #b5c5a5); }
 
+  #field-atlas .portrait-card { position: relative; min-height: 420px; margin: 0; isolation: isolate; }
+  #field-atlas .portrait-card::before {
+    position: absolute;
+    z-index: -1;
+    inset: 1.2rem 3.2rem 4.7rem 3.2rem;
+    border-radius: 48% 48% 3px 3px;
+    background: var(--fa-clay);
+    content: "";
+    transform: rotate(4deg);
+  }
+  #field-atlas .portrait-frame {
+    position: absolute;
+    top: 0;
+    bottom: 4.25rem;
+    left: 50%;
+    overflow: hidden;
+    width: min(68%, 230px);
+    border: 1px solid var(--fa-line);
+    border-radius: 48% 48% 3px 3px;
+    background: #fff;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.16);
+    transform: translateX(-50%);
+  }
+  #field-atlas .portrait-frame img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
+  #field-atlas .portrait-index {
+    position: absolute;
+    top: 0.6rem;
+    right: 0;
+    color: var(--fa-clay);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+  }
+  #field-atlas .portrait-caption { position: absolute; right: 0; bottom: 0.8rem; left: 0.8rem; display: flex; align-items: center; gap: 0.75rem; }
+  #field-atlas .portrait-caption::before { width: 2rem; height: 1px; background: var(--fa-clay); content: ""; }
+  #field-atlas .portrait-caption span { color: var(--fa-muted); font-size: 0.65rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+
+  #field-atlas .map-feature {
+    display: grid;
+    grid-template-columns: minmax(190px, 0.65fr) minmax(0, 1.35fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+    padding: 3.5rem 0;
+    border-bottom: 1px solid var(--fa-line);
+  }
+  #field-atlas .map-feature h2 { margin: 0; color: var(--fa-ink); font: 400 clamp(2rem, 4vw, 3rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -0.04em; }
+  #field-atlas .map-feature-note { margin: 1rem 0 0; color: var(--fa-muted); font-size: 0.95rem; line-height: 1.7; }
+  #field-atlas .map-feature .map-card { min-height: 340px; }
+  #field-atlas .map-feature .map-meta, #field-atlas .map-feature .map-caption, #field-atlas .map-feature .map-scale { z-index: 2; }
+
   #field-atlas .intro, #field-atlas .section-heading { display: grid; grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: end; }
-  #field-atlas .intro { padding: 4rem 0; border-bottom: 1px solid var(--fa-line); }
+  #field-atlas .intro { align-items: center; padding: 4rem 0; border-bottom: 1px solid var(--fa-line); }
   #field-atlas .section-label { display: block; margin: 0 0 1rem; color: var(--fa-clay); }
   #field-atlas .intro h2, #field-atlas .section h2, #field-atlas .contact h2 {
     margin: 0; color: var(--fa-ink); font: 400 clamp(2rem, 4vw, 3rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -0.04em;
@@ -149,8 +201,9 @@ _styles: |
 
   @media (max-width: 760px) {
     .post { padding-top: 2rem; }
-    #field-atlas .atlas-hero, #field-atlas .intro, #field-atlas .section-heading { grid-template-columns: 1fr; }
+    #field-atlas .atlas-hero, #field-atlas .intro, #field-atlas .map-feature, #field-atlas .section-heading { grid-template-columns: 1fr; }
     #field-atlas .atlas-hero { gap: 2.5rem; }
+    #field-atlas .portrait-card { min-height: 420px; max-width: 390px; width: 100%; justify-self: center; }
     #field-atlas .section-note { justify-self: start; }
     #field-atlas .map-card { min-height: 360px; }
     #field-atlas .contact { align-items: flex-start; flex-direction: column; }
@@ -179,13 +232,40 @@ _styles: |
         <a class="button button-secondary" href="mailto:theorodovitis@gmail.com">Get in touch</a>
       </div>
       <div class="location">
-        <span class="location-label">Based in</span><strong>Greece</strong>
+        <span class="location-label">Based in</span><strong>SZB,Austria</strong>
         <span class="location-label">Working across</span><strong>Forestry · GIS · Earth observation</strong>
       </div>
     </div>
 
-    <figure class="map-card" role="img" aria-label="Original topographic line art representing the connection between field observations and satellite imagery.">
-      <div class="map-meta"><span>FIELD TO ORBIT</span><span>FIELD NOTE / 01</span></div>
+      <figure class="portrait-card" aria-labelledby="portrait-caption">
+      <span class="portrait-index">PROFILE / 01</span>
+      <div class="portrait-frame">
+        <img src="{{ '/assets/img/Firefly_Resize.jpg' | relative_url }}" alt="Portrait of Theodoros Rodovitis" />
+      </div>
+      <figcaption class="portrait-caption" id="portrait-caption"><span>Forester · Geospatial analyst · Digital Earth MSc student</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="intro" aria-labelledby="perspective">
+    <div>
+      <p class="section-label">01 / PERSPECTIVE</p>
+      <h2 id="perspective">Grounded in place.<br>Curious about change.</h2>
+    </div>
+    <div class="intro-copy">
+      <p>My training in forestry taught me to understand landscapes through both maps and field observation. Geospatial analysis lets me connect that ground-level knowledge with broader patterns seen in spatial data and satellite imagery.</p>
+      <p>I am currently pursuing the <strong>Copernicus Master in Digital Earth</strong>, an Erasmus Mundus programme delivered by the University of Salzburg and Palacký University Olomouc. Before that, I completed an integrated master’s degree in Forestry and Management of Environment and Natural Resources at Democritus University of Thrace.</p>
+      <p>I am especially interested in bringing practical environmental knowledge together with GIS, remote sensing, and data-driven methods to understand and manage natural landscapes, and to contribute to international academic and technical collaboration.</p>
+    </div>
+  </section>
+
+  <section class="map-feature" aria-labelledby="map-feature-title">
+    <div class="map-feature-heading">
+      <p class="section-label">FIELD NOTE / 01</p>
+      <h2 id="map-feature-title">A landscape seen from two scales.</h2>
+      <p class="map-feature-note">Ground observations and satellite imagery reveal different layers of the same landscape.</p>
+    </div>
+    <figure class="map-card" aria-labelledby="map-feature-caption">
+      <div class="map-meta"><span>FIELD TO ORBIT</span><span>TOPOGRAPHIC STUDY / 01</span></div>
       <svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
         <path class="contour" d="M-50 118 C20 55 74 42 122 70 C167 96 165 145 121 171 C72 201 16 188 -17 231 C-44 266 -19 318 39 333 C101 350 138 318 162 277 C190 229 242 219 281 249 C326 284 309 344 269 371 C224 402 171 395 152 441 C135 482 178 527 236 530" />
         <path class="contour" d="M-32 145 C28 91 77 77 112 99 C149 122 146 154 110 178 C68 206 20 203 -1 239 C-21 273 4 305 47 317 C92 330 122 301 144 266 C171 223 236 198 286 230 C343 267 333 336 291 375 C249 414 195 417 183 450 C171 484 212 515 259 522" />
@@ -200,22 +280,9 @@ _styles: |
         <path class="contour" d="M80 399 C117 373 153 371 177 391 C198 410 189 434 161 450 C131 468 99 466 79 487 C61 507 70 532 101 548" />
         <circle class="map-marker" cx="359" cy="266" r="7" />
       </svg>
-      <figcaption class="map-caption"><span>Field knowledge, spatial perspective</span><strong>From ground<br>to the wider view.</strong></figcaption>
+      <figcaption class="map-caption" id="map-feature-caption"><span>Field knowledge, spatial perspective</span><strong>From ground<br>to the wider view.</strong></figcaption>
       <div class="map-scale"><span>FIELD</span><span></span><span>ORBIT</span></div>
     </figure>
-
-  </section>
-
-  <section class="intro" aria-labelledby="perspective">
-    <div>
-      <p class="section-label">01 / PERSPECTIVE</p>
-      <h2 id="perspective">Grounded in place.<br>Curious about change.</h2>
-    </div>
-    <div class="intro-copy">
-      <p>My training in forestry taught me to understand landscapes through both maps and field observation. Geospatial analysis lets me connect that ground-level knowledge with broader patterns seen in spatial data and satellite imagery.</p>
-      <p>I am currently pursuing the <strong>Copernicus Master in Digital Earth</strong>, an Erasmus Mundus programme delivered by the University of Salzburg and Palacký University Olomouc. Before that, I completed an integrated master’s degree in Forestry and Management of Environment and Natural Resources at Democritus University of Thrace.</p>
-      <p>I am especially interested in bringing practical environmental knowledge together with GIS, remote sensing, and data-driven methods to understand and manage natural landscapes, and to contribute to international academic and technical collaboration.</p>
-    </div>
   </section>
 
   <section class="section" id="experience" aria-labelledby="experience-title">
@@ -256,11 +323,11 @@ _styles: |
   <section class="section" id="methods" aria-labelledby="methods-title">
     <div class="section-heading">
       <div><p class="section-label">04 / METHODS</p><h2 id="methods-title">Tools for reading landscapes.</h2></div>
-      <p class="section-note">Practical GIS, Earth observation, and field methods used across forestry work.</p>
+      <p class="section-note">Practical GIS, Earth observation techniques and field methods.</p>
     </div>
     <div class="methods">
-      <article class="method"><span class="method-number">01</span><h3>Map</h3><p>ArcGIS Pro · ArcMap · QGIS · Forest mapping</p></article>
-      <article class="method"><span class="method-number">02</span><h3>Observe</h3><p>Satellite imagery · Forest-boundary analysis · Field assessment</p></article>
+      <article class="method"><span class="method-number">01</span><h3>Toolset</h3><p>ArcGIS Pro · QGIS · Ecognition · Snap </p></article>
+      <article class="method"><span class="method-number">02</span><h3>Observe</h3><p> Satellite Imagery Analysis & Remote Sensing · Orthophotography analysis · Field assessment</p></article>
       <article class="method"><span class="method-number">03</span><h3>Improve</h3><p>Spatial data correction · Geospatial data validation · GIS analysis</p></article>
     </div>
   </section>
