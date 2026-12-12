@@ -9,6 +9,8 @@ A professional home for my work in forestry, geospatial analysis, and Earth obse
 - **Home page and introduction:** `_pages/about.md`
 - **CV dropdown and document links:** `_pages/cv.md`
 - **CV and Occupational Profile PDFs:** `assets/pdf/`
+- **Global dropdown styling:** `assets/css/main.scss`
+- **Theme override record:** `.al-folio-overrides.yml`
 - **Projects index and summaries:** `_pages/projects.md`
 - **Project detail pages:** for example, `_pages/storm-daniel.md`
 - **Email and public profiles:** `_data/socials.yml`
@@ -23,7 +25,7 @@ To add a project, create its detail page in `_pages/`, add that file to the expl
 3. Open a pull request to review the changes.
 4. Merge when the draft is ready. GitHub Pages then rebuilds and publishes the website.
 
-The **CV** navigation item is a dropdown. Its two choices point directly to the CV and Occupational Profile PDFs, so visitors can open either document without going through a project-style detail page. To update a document, replace its PDF in `assets/pdf/` and keep the existing filename, or change the corresponding child link in `_pages/cv.md`. The page body keeps the same choices available as a simple fallback.
+The **CV** navigation item is a dropdown: it opens on hover with a mouse and on tap on touch screens. Its centered, smaller menu labels point directly to the CV and Occupational Profile PDFs, without a project-style detail page. To update a document, replace its PDF in `assets/pdf/` and keep the existing filename, or change the corresponding child link in `_pages/cv.md`. The page body keeps the same choices available as a simple fallback. The global stylesheet locally overrides the matching `al_folio_core` file to add desktop hover behavior; `.al-folio-overrides.yml` records that relationship for future theme updates.
 
 ## About the site
 
