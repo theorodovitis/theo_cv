@@ -244,6 +244,7 @@ _styles: |
       </div>
       <figcaption class="portrait-caption" id="portrait-caption"><span>Forester · Geospatial analyst · Digital Earth MSc student</span></figcaption>
     </figure>
+
   </section>
 
   <section class="intro" aria-labelledby="perspective">
