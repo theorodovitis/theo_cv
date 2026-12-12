@@ -25,7 +25,7 @@ To add a project, create its detail page in `_pages/`, add that file to the expl
 3. Open a pull request to review the changes.
 4. Merge when the draft is ready. GitHub Pages then rebuilds and publishes the website.
 
-The **CV** navigation item is a dropdown: it opens on hover with a mouse and on tap on touch screens. Its centered, smaller menu labels point directly to the CV and Occupational Profile PDFs, without a project-style detail page. To update a document, replace its PDF in `assets/pdf/` and keep the existing filename, or change the corresponding child link in `_pages/cv.md`. The page body keeps the same choices available as a simple fallback. The global stylesheet locally overrides the matching `al_folio_core` file to add desktop hover behavior; `.al-folio-overrides.yml` records that relationship for future theme updates.
+The **CV** navigation item is a dropdown: it opens on hover with a mouse and on tap on touch screens. The compact menu sits centered beneath the CV label, and its smaller centered labels point directly to the CV and Occupational Profile PDFs, without a project-style detail page. To update a document, replace its PDF in `assets/pdf/` and keep the existing filename, or change the corresponding child link in `_pages/cv.md`. The page body keeps the same choices available as a simple fallback. The global stylesheet locally overrides the matching `al_folio_core` file to add desktop hover behavior and position the menu; `.al-folio-overrides.yml` records that relationship for future theme updates.
 
 ## About the site
 

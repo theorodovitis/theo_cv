@@ -38,7 +38,18 @@
   }
 }
 
+#navbar .nav-item.dropdown > .dropdown-menu {
+  top: 100% !important;
+  left: 50% !important;
+  right: auto !important;
+  min-width: 0;
+  width: max-content;
+  transform: translateX(-50%) !important;
+}
+
 #navbar .nav-item.dropdown > .dropdown-menu .dropdown-item {
   font-size: 0.76rem;
+  padding-inline: 0.65rem;
   text-align: center;
+  white-space: nowrap;
 }
