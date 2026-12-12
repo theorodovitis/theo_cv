@@ -8,8 +8,12 @@ A professional home for my work in forestry, geospatial analysis, and Earth obse
 
 - **Home page and introduction:** `_pages/about.md`
 - **CV information:** `_data/cv.yml`
+- **Projects index and summaries:** `_pages/projects.md`
+- **Project detail pages:** for example, `_pages/storm-daniel.md`
 - **Email and public profiles:** `_data/socials.yml`
 - **Website title, address, and published pages:** `_config.yml`
+
+To add a project, create its detail page in `_pages/`, add that file to the explicit `include` list in `_config.yml`, and add a summary card linking to its page in `_pages/projects.md`. The Projects page contains one example card and the Storm Daniel detail page to use as a pattern.
 
 ## A beginner-friendly GitHub workflow
 

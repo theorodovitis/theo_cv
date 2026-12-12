@@ -206,7 +206,7 @@ kramdown:
       start_line: 1
 
 # Includes & excludes
-include: ["_pages/about.md", "_pages/cv.md", "_pages/404.md"]
+include: ["_pages/about.md", "_pages/cv.md", "_pages/projects.md", "_pages/storm-daniel.md", "_pages/404.md"]
 exclude:
   - _posts/
   - _projects/
