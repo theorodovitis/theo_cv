@@ -228,7 +228,7 @@ _styles: |
       <p class="atlas-role">Forester <span aria-hidden="true">·</span> Geospatial analyst <span aria-hidden="true">·</span> Digital Earth MSc student</p>
       <p class="atlas-lede">I work between field observations, forest mapping, and satellite imagery to make landscape data clearer and more useful.</p>
       <div class="actions">
-        <a class="button button-primary" href="{{ '/cv/' | relative_url }}">Explore my CV <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary" href="{{ '/assets/pdf/theodoros-rodovitis-cv.pdf' | relative_url }}">Explore my CV <span aria-hidden="true">↗</span></a>
         <a class="button button-secondary" href="mailto:theorodovitis@gmail.com">Get in touch</a>
       </div>
       <div class="location">

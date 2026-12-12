@@ -7,7 +7,8 @@ A professional home for my work in forestry, geospatial analysis, and Earth obse
 ## Where to make updates
 
 - **Home page and introduction:** `_pages/about.md`
-- **CV information:** `_data/cv.yml`
+- **CV dropdown and document links:** `_pages/cv.md`
+- **CV and Occupational Profile PDFs:** `assets/pdf/`
 - **Projects index and summaries:** `_pages/projects.md`
 - **Project detail pages:** for example, `_pages/storm-daniel.md`
 - **Email and public profiles:** `_data/socials.yml`
@@ -22,7 +23,7 @@ To add a project, create its detail page in `_pages/`, add that file to the expl
 3. Open a pull request to review the changes.
 4. Merge when the draft is ready. GitHub Pages then rebuilds and publishes the website.
 
-Changes to the CV data on `main` trigger the RenderCV workflow. The current CV data fails RenderCV validation, so there is no generated personal PDF or download link yet. The HTML CV remains available on the site; we can add a PDF link after the data validates and the workflow produces a personal file.
+The **CV** navigation item is a dropdown. Its two choices point directly to the CV and Occupational Profile PDFs, so visitors can open either document without going through a project-style detail page. To update a document, replace its PDF in `assets/pdf/` and keep the existing filename, or change the corresponding child link in `_pages/cv.md`. The page body keeps the same choices available as a simple fallback.
 
 ## About the site
 
