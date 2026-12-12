@@ -38,13 +38,15 @@
   }
 }
 
-#navbarDropdown + .dropdown-menu {
-  top: 100% !important;
-  left: 50% !important;
-  right: auto !important;
-  min-width: 0 !important;
-  width: max-content !important;
-  transform: translateX(-50%) !important;
+@media (min-width: 576px) {
+  #navbarDropdown + .dropdown-menu {
+    top: 100% !important;
+    left: 50% !important;
+    right: auto !important;
+    min-width: 0 !important;
+    width: max-content !important;
+    transform: translateX(-50%) !important;
+  }
 }
 
 #navbarDropdown + .dropdown-menu .dropdown-item {
