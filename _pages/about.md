@@ -163,9 +163,14 @@ _styles: |
   #field-atlas .intro, #field-atlas .section-heading { display: grid; grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: end; }
   #field-atlas .intro { align-items: center; padding: 4rem 0; border-bottom: 1px solid var(--fa-line); }
   #field-atlas .section-label { display: block; margin: 0 0 1rem; color: var(--fa-clay); }
-  #field-atlas .intro h2, #field-atlas .section h2, #field-atlas .contact h2 {
+  #field-atlas .section-title-line { display: flex; align-items: baseline; gap: 0.85rem; }
+  #field-atlas .section-title-line .section-label { flex: 0 0 auto; margin: 0; color: var(--fa-clay); font-size: 0.78rem; }
+  #field-atlas .intro h2, #field-atlas .contact h2 {
     margin: 0; color: var(--fa-ink); font: 400 clamp(2rem, 4vw, 3rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -0.04em;
   }
+  #field-atlas .intro .section-title-line h2 { margin: 0; color: var(--fa-clay); font: 400 clamp(2.6rem, 5vw, 3.5rem)/1 Georgia, "Times New Roman", serif; letter-spacing: -0.055em; }
+  #field-atlas .section h2 { margin: 0; color: var(--fa-clay); font: 400 clamp(2.6rem, 5vw, 3.5rem)/1 Georgia, "Times New Roman", serif; letter-spacing: -0.055em; }
+  #field-atlas .section-tagline { margin: .55rem 0 0; color: var(--fa-muted); font: italic 400 clamp(1rem, 1.6vw, 1.15rem)/1.4 Georgia, "Times New Roman", serif; }
   #field-atlas .intro-copy p { margin: 0 0 1rem; color: var(--fa-muted); font-size: 1rem; line-height: 1.8; }
   #field-atlas .intro-copy p:last-child { margin-bottom: 0; }
   #field-atlas .section { padding: 4rem 0; border-bottom: 1px solid var(--fa-line); }
@@ -249,13 +254,62 @@ _styles: |
 
   <section class="intro" aria-labelledby="perspective">
     <div>
-      <p class="section-label">01 / PERSPECTIVE</p>
-      <h2 id="perspective">Grounded in place.<br>Curious about change.</h2>
+      <div class="section-title-line"><p class="section-label">01</p><h2 id="perspective">Perspective</h2></div>
+      <p class="section-tagline">Grounded in place. Curious about change.</p>
     </div>
     <div class="intro-copy">
       <p>My training in forestry taught me to understand landscapes through both maps and field observation. Geospatial analysis lets me connect that ground-level knowledge with broader patterns seen in spatial data and satellite imagery.</p>
       <p>I am currently pursuing the <strong>Copernicus Master in Digital Earth</strong>, an Erasmus Mundus programme delivered by the University of Salzburg and Palacký University Olomouc. Before that, I completed an integrated master’s degree in Forestry and Management of Environment and Natural Resources at Democritus University of Thrace.</p>
       <p>I am especially interested in bringing practical environmental knowledge together with GIS, remote sensing, and data-driven methods to understand and manage natural landscapes, and to contribute to international academic and technical collaboration.</p>
+    </div>
+  </section>
+
+
+
+  <section class="section" id="experience" aria-labelledby="experience-title">
+    <div class="section-heading">
+      <div><div class="section-title-line"><p class="section-label">02</p><h2 id="experience-title">Experience</h2></div><p class="section-tagline">Work shaped by place.</p></div>
+      <p class="section-note">A practice built around spatial data, field checks, and careful attention to landscape boundaries.</p>
+    </div>
+    <article class="timeline">
+      <div class="timeline-date">2023 — 2026<span class="timeline-place">Edessa, Greece</span></div>
+      <div>
+        <h3>Forester &amp; GIS Analyst</h3>
+        <p class="organization">Pella Forestry Directorate · Land Registry Department</p>
+        <p class="detail">Maintained and improved forest-map accuracy through spatial analysis and data correction.</p>
+        <p class="detail">Updated geospatial datasets and analyzed forest boundaries using field assessments and satellite imagery.</p>
+      </div>
+    </article>
+    <article class="timeline">
+      <div class="timeline-date">2019<span class="timeline-place">Edessa, Greece</span></div>
+      <div>
+        <h3>Forestry Intern</h3>
+        <p class="organization">Pella Development S.A. OTA</p>
+        <p class="detail">Completed a forestry internship.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="education-title">
+    <div class="section-heading">
+      <div><div class="section-title-line"><p class="section-label">03</p><h2 id="education-title">Education</h2></div><p class="section-tagline">Learning the Earth at multiple scales.</p></div>
+      <p class="section-note">Forestry training followed by an Erasmus Mundus master’s programme in Digital Earth.</p>
+    </div>
+    <div class="study-grid">
+      <article class="study"><span class="study-date">2026 — Present</span><h3>Copernicus Master in Digital Earth</h3><p>Erasmus Mundus programme · University of Salzburg (PLUS) and Palacký University Olomouc (UPOL)</p></article>
+      <article class="study"><span class="study-date">2015 — 2022</span><h3>Integrated Master’s in Forestry</h3><p>Forestry and Management of Environment and Natural Resources · Democritus University of Thrace</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="methods" aria-labelledby="methods-title">
+    <div class="section-heading">
+      <div><div class="section-title-line"><p class="section-label">04</p><h2 id="methods-title">Methods</h2></div><p class="section-tagline">Tools for reading landscapes.</p></div>
+      <p class="section-note">Practical GIS, Earth observation techniques and field methods.</p>
+    </div>
+    <div class="methods">
+      <article class="method"><span class="method-number">01</span><h3>Toolset</h3><p>ArcGIS Pro · QGIS · Ecognition · Snap </p></article>
+      <article class="method"><span class="method-number">02</span><h3>Observe</h3><p> Satellite Imagery Analysis & Remote Sensing · Orthophotography analysis · Field assessment</p></article>
+      <article class="method"><span class="method-number">03</span><h3>Improve</h3><p>Spatial data correction · Geospatial data validation · GIS analysis</p></article>
     </div>
   </section>
 
@@ -286,53 +340,6 @@ _styles: |
     </figure>
   </section>
 
-  <section class="section" id="experience" aria-labelledby="experience-title">
-    <div class="section-heading">
-      <div><p class="section-label">02 / EXPERIENCE</p><h2 id="experience-title">Work shaped by place.</h2></div>
-      <p class="section-note">A practice built around spatial data, field checks, and careful attention to landscape boundaries.</p>
-    </div>
-    <article class="timeline">
-      <div class="timeline-date">2023 — 2026<span class="timeline-place">Edessa, Greece</span></div>
-      <div>
-        <h3>Forester &amp; GIS Analyst</h3>
-        <p class="organization">Pella Forestry Directorate · Land Registry Department</p>
-        <p class="detail">Maintained and improved forest-map accuracy through spatial analysis and data correction.</p>
-        <p class="detail">Updated geospatial datasets and analyzed forest boundaries using field assessments and satellite imagery.</p>
-      </div>
-    </article>
-    <article class="timeline">
-      <div class="timeline-date">2019<span class="timeline-place">Edessa, Greece</span></div>
-      <div>
-        <h3>Forestry Intern</h3>
-        <p class="organization">Pella Development S.A. OTA</p>
-        <p class="detail">Completed a forestry internship.</p>
-      </div>
-    </article>
-  </section>
-
-  <section class="section" id="education" aria-labelledby="education-title">
-    <div class="section-heading">
-      <div><p class="section-label">03 / EDUCATION</p><h2 id="education-title">Learning the Earth at multiple scales.</h2></div>
-      <p class="section-note">Forestry training followed by an Erasmus Mundus master’s programme in Digital Earth.</p>
-    </div>
-    <div class="study-grid">
-      <article class="study"><span class="study-date">2026 — Present</span><h3>Copernicus Master in Digital Earth</h3><p>Erasmus Mundus programme · University of Salzburg (PLUS) and Palacký University Olomouc (UPOL)</p></article>
-      <article class="study"><span class="study-date">2015 — 2022</span><h3>Integrated Master’s in Forestry</h3><p>Forestry and Management of Environment and Natural Resources · Democritus University of Thrace</p></article>
-    </div>
-  </section>
-
-  <section class="section" id="methods" aria-labelledby="methods-title">
-    <div class="section-heading">
-      <div><p class="section-label">04 / METHODS</p><h2 id="methods-title">Tools for reading landscapes.</h2></div>
-      <p class="section-note">Practical GIS, Earth observation techniques and field methods.</p>
-    </div>
-    <div class="methods">
-      <article class="method"><span class="method-number">01</span><h3>Toolset</h3><p>ArcGIS Pro · QGIS · Ecognition · Snap </p></article>
-      <article class="method"><span class="method-number">02</span><h3>Observe</h3><p> Satellite Imagery Analysis & Remote Sensing · Orthophotography analysis · Field assessment</p></article>
-      <article class="method"><span class="method-number">03</span><h3>Improve</h3><p>Spatial data correction · Geospatial data validation · GIS analysis</p></article>
-    </div>
-  </section>
-
   <section class="contact" aria-labelledby="contact-title">
     <div>
       <p class="section-label">NEXT CONVERSATION</p>
@@ -342,3 +349,4 @@ _styles: |
     <div class="contact-links"><a class="contact-link" href="mailto:theorodovitis@gmail.com">Email Theodoros <span aria-hidden="true">↗</span></a><a class="contact-link contact-link--quiet" href="https://github.com/theorodovitis" rel="noopener" target="_blank">GitHub profile <span aria-hidden="true">↗</span></a></div>
   </section>
 </div>
+
