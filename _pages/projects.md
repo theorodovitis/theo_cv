@@ -72,7 +72,7 @@ _styles: |
       <h1 id="projects-title">Projects<span>.</span></h1>
       <p class="intro-copy">Research and applied mapping across remote sensing and geospatial analysis. Each case study brings its data, methods and mapped results together in context.</p>
     </div>
-    <div class="collection-line"><strong>01</strong><span>Detailed case study</span><span class="collection-note">More projects will be added as they are ready.</span></div>
+    <div class="collection-line"><strong>02</strong><span>Detailed case studies</span><span class="collection-note">More projects will be added as they are ready.</span></div>
   </header>
 
   <section class="project-list" aria-label="Selected projects">
@@ -94,5 +94,23 @@ _styles: |
         <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
       </div>
     </a>
+    <a class="project-card" href="{{ '/projects/chiemsee-segmentation/' | relative_url }}" aria-label="Read the Chiemsee image segmentation case study">
+      <figure class="project-image">
+        <img src="{{ '/assets/img/projects/chiemsee-arcgis-segmentation.jpg' | relative_url }}" alt="ArcGIS Pro Segment Mean Shift output over Chiemsee, with cyan boundaries outlining the image segments." loading="lazy">
+        <figcaption>ArcGIS Pro Segment Mean Shift · Chiemsee</figcaption>
+      </figure>
+      <div class="project-copy">
+        <span class="eyebrow">Case study 02 · Advanced remote sensing · Chiemsee</span>
+        <h2>Comparing segmentation<br>approaches at <em>Chiemsee.</em></h2>
+        <p>A visual comparison of eCognition multiresolution segmentation and ArcGIS Pro Segment Mean Shift on Pléiades imagery, focused on delineating forest and vegetation before large water bodies.</p>
+        <ul class="project-tags" aria-label="Project details">
+          <li>Pléiades imagery</li>
+          <li>eCognition MRS</li>
+          <li>ArcGIS Pro</li>
+        </ul>
+        <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
+      </div>
+    </a>
   </section>
 </main>
+
