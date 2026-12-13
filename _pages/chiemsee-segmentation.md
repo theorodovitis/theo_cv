@@ -127,14 +127,14 @@ _styles: |
     </div>
     <div class="figure-grid">
       <figure>
-        <div class="visual"><img src="{{ '/assets/img/projects/chiemsee-ecognition-segmentation.jpg' | relative_url }}" alt="eCognition multiresolution segmentation result over Chiemsee, showing segmented boundaries across land and water." loading="lazy"></div>
+        <div class="visual"><img src="{{ '/assets/img/projects/pleiades_forest_ecogn.png' | relative_url }}" alt="eCognition multiresolution segmentation result over Chiemsee, showing segmented boundaries across land and water." loading="lazy"></div>
         <figcaption><strong>eCognition</strong><span>Multiresolution Segmentation · scale 300 · shape 0.15 · compactness 0.5</span></figcaption>
-        <a class="image-link" href="{{ '/assets/img/projects/chiemsee-ecognition-segmentation.jpg' | relative_url }}" target="_blank" rel="noopener">Open image full size ↗</a>
+        <a class="image-link" href="{{ '/assets/img/projects/pleiades_forest_ecogn.png' | relative_url }}" target="_blank" rel="noopener">Open image full size ↗</a>
       </figure>
       <figure>
-        <div class="visual"><img src="{{ '/assets/img/projects/chiemsee-arcgis-segmentation.jpg' | relative_url }}" alt="ArcGIS Pro Segment Mean Shift result over Chiemsee, showing cyan segment boundaries across land and water." loading="lazy"></div>
+        <div class="visual"><img src="{{ '/assets/img/projects/pleiades_forest_arc_clr.png' | relative_url }}" alt="ArcGIS Pro Segment Mean Shift result over Chiemsee, showing cyan segment boundaries across land and water." loading="lazy"></div>
         <figcaption><strong>ArcGIS Pro</strong><span>Segment Mean Shift · spectral detail 15 · spatial detail 4 · minimum segment size 200 pixels</span></figcaption>
-        <a class="image-link" href="{{ '/assets/img/projects/chiemsee-arcgis-segmentation.jpg' | relative_url }}" target="_blank" rel="noopener">Open image full size ↗</a>
+        <a class="image-link" href="{{ '/assets/img/projects/pleiades_forest_arc_clr.png' | relative_url }}" target="_blank" rel="noopener">Open image full size ↗</a>
       </figure>
     </div>
   </section>
