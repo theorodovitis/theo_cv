@@ -65,8 +65,6 @@ _styles: |
   #chiemsee-case figure { min-width: 0; margin: 0; }
   #chiemsee-case .visual { display: grid; min-height: 300px; place-items: center; padding: .5rem; border: 1px solid var(--chi-line); background: #101914; }
   #chiemsee-case .visual img { display: block; width: 100%; max-height: 560px; object-fit: contain; }
-  #chiemsee-case .overview-visual { min-height: 0; }
-  #chiemsee-case .overview-visual img { max-height: 620px; }
   #chiemsee-case figcaption { display: flex; justify-content: space-between; gap: .85rem; padding: .75rem 0 0; color: var(--chi-muted); font-size: .73rem; line-height: 1.6; }
   #chiemsee-case figcaption strong { flex: 0 0 auto; color: var(--chi-clay); font-size: .65rem; letter-spacing: .08em; text-transform: uppercase; }
   #chiemsee-case .image-link { display: inline-block; margin-top: .5rem; color: var(--chi-clay); font-size: .7rem; font-weight: 700; text-decoration: none; }
@@ -102,18 +100,6 @@ _styles: |
     </div>
     <aside class="hero-note" aria-label="Project summary"><strong>Two algorithms.<br>One landscape.</strong><span>A parameter-based visual comparison in eCognition and ArcGIS Pro.</span></aside>
   </header>
-
-  <section class="section" aria-labelledby="overview-title">
-    <div class="section-heading">
-      <div><span class="section-index">Study area</span><h2 id="overview-title">Chiemsee and its island landscapes.</h2></div>
-      <p>This Sentinel-2 L2A true-colour view situates the study area around Chiemsee. The segmentation results below were produced from Pléiades imagery; this image is included for geographic context.</p>
-    </div>
-    <figure class="overview-figure">
-      <div class="visual overview-visual"><img src="{{ '/assets/img/projects/chiemsee-sentinel2-overview.jpg' | relative_url }}" alt="Sentinel-2 L2A true-colour overview of Chiemsee, showing its shoreline, islands and surrounding landscape." loading="lazy"></div>
-      <figcaption><strong>Study-area overview</strong><span>Sentinel-2 L2A · True colour · 16 October 2026</span></figcaption>
-      <a class="image-link" href="{{ '/assets/img/projects/chiemsee-sentinel2-overview.jpg' | relative_url }}" target="_blank" rel="noopener">Open image full size ↗</a>
-    </figure>
-  </section>
 
   <section class="section" aria-labelledby="approach-title">
     <div class="section-heading">

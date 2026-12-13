@@ -41,6 +41,7 @@ _styles: |
   #project-index .project-card:hover { border-color: var(--fa-clay); transform: translateY(-2px); }
   #project-index .project-card:focus-visible { outline: 3px solid var(--fa-clay); outline-offset: 4px; }
   #project-index .project-image { position: relative; z-index: 0; min-height: 320px; aspect-ratio: 1.55; margin: 0; overflow: hidden; background: var(--fa-forest); }
+  #project-index .project-card--chiemsee .project-image { background: #0c2024; }
   #project-index .project-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
   #project-index .project-image figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 2.2rem 1.1rem .85rem; background: linear-gradient(transparent, rgba(13, 23, 18, .8)); color: #fff; font-size: .68rem; letter-spacing: .04em; }
   #project-index .project-copy { position: relative; z-index: 1; display: flex; min-width: 0; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(1.5rem, 4vw, 3.2rem); background: var(--global-card-bg-color); }
@@ -94,10 +95,10 @@ _styles: |
         <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
       </div>
     </a>
-    <a class="project-card" href="{{ '/projects/chiemsee-segmentation/' | relative_url }}" aria-label="Read the Chiemsee image segmentation case study">
+    <a class="project-card project-card--chiemsee" href="{{ '/projects/chiemsee-segmentation/' | relative_url }}" aria-label="Read the Chiemsee image segmentation case study">
       <figure class="project-image">
-        <img src="{{ '/assets/img/projects/chiemsee-arcgis-segmentation.jpg' | relative_url }}" alt="ArcGIS Pro Segment Mean Shift output over Chiemsee, with cyan boundaries outlining the image segments." loading="lazy">
-        <figcaption>ArcGIS Pro Segment Mean Shift · Chiemsee</figcaption>
+        <img src="{{ '/assets/img/projects/chiemsee-pleiades-thumbnail.png' | relative_url }}" alt="Pléiades satellite image of Chiemsee with Herreninsel and inset detail areas." loading="lazy">
+        <figcaption>Pléiades imagery · Chiemsee</figcaption>
       </figure>
       <div class="project-copy">
         <span class="eyebrow">Case study 02 · Advanced remote sensing · Chiemsee</span>
