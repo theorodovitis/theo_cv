@@ -255,7 +255,7 @@ _styles: |
   <section class="intro" aria-labelledby="perspective">
     <div>
       <div class="section-title-line"><p class="section-label">01</p><h2 id="perspective">Perspective</h2></div>
-      <p class="section-tagline">Grounded in place. Curious about change.</p>
+      <p class="section-tagline">Grounded in place. Curious about the changes ahead.</p>
     </div>
     <div class="intro-copy">
       <p>My training in forestry taught me to understand landscapes through both maps and field observation. Geospatial analysis lets me connect that ground-level knowledge with broader patterns seen in spatial data and satellite imagery.</p>
