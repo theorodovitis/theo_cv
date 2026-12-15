@@ -12,8 +12,8 @@ description: >
 footer_text: |
   <div class="portfolio-footer-credit">Theodoros Rodovitis · Forestry, geospatial analysis, and Earth observation.</div>
   <p style="margin: 1.4rem 0 0.6rem; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase;">Copernicus Master in Digital Earth · Programme and funding partners</p>
-  <div role="group" aria-label="Programme and funding partners" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: clamp(1rem, 3vw, 2.25rem); width: min(100%, 58rem); margin: 0.75rem auto 0; padding: 1rem 1.25rem; background: #fff; border-radius: 4px;">
-    <img src="/theo_cv/assets/img/affiliations/eu-co-funded.jpg" alt="Co-funded by the European Union" loading="eager" style="display: block; width: auto; max-width: min(100%, 250px); max-height: 54px; object-fit: contain;">
+  <div role="group" aria-label="Programme and funding partners" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: clamp(1rem, 3vw, 2.25rem); width: min(100%, 58rem); margin: 0.75rem auto 0; padding: 1rem 1.25rem; ">
+    <img src="/theo_cv/assets/img/affiliations/eu-co-funded.png" alt="Co-funded by the European Union" loading="eager" style="display: block; width: auto; max-width: min(100%, 250px); max-height: 54px; object-fit: contain;">
     <img src="/theo_cv/assets/img/affiliations/university-of-salzburg.png" alt="University of Salzburg" loading="eager" style="display: block; width: auto; max-width: min(100%, 250px); max-height: 82px; object-fit: contain;">
     <img src="/theo_cv/assets/img/affiliations/palacky-university-olomouc.png" alt="Palacký University Olomouc" loading="eager" style="display: block; width: auto; max-width: min(100%, 120px); max-height: 72px; object-fit: contain;">
   </div>
