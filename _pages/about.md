@@ -5,6 +5,7 @@ permalink: /
 description: Forestry, geospatial analysis, and a wider view of the changing Earth.
 nav: false
 nav_order: 1
+map: true
 _styles: |
   :root {
     --fa-paper: #f4f1e7;
@@ -93,7 +94,8 @@ _styles: |
   #field-atlas .button-secondary:hover { border-color: var(--fa-clay); color: var(--fa-clay); }
 
   #field-atlas .location { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; padding-top: 1.1rem; border-top: 1px solid var(--fa-line); }
-  #field-atlas .location strong { color: var(--fa-ink); font-size: var(--type-body); }
+  #field-atlas .location-item { display: inline-flex; align-items: baseline; gap: 0.4rem; white-space: nowrap; }
+  #field-atlas .location strong { color: var(--fa-ink); font-size: 0.9rem; }
   #field-atlas .location-label { font-size: 0.62rem; }
 
   #field-atlas .map-card { position: relative; min-height: 430px; margin: 0; overflow: hidden; border-radius: 3px; background: var(--fa-forest); color: #f5f0e2; }
@@ -159,6 +161,19 @@ _styles: |
   #field-atlas .map-feature-note { margin: 1rem 0 0; color: var(--fa-muted); font-size: var(--type-body); line-height: var(--type-body-leading); }
   #field-atlas .map-feature .map-card { min-height: 340px; }
   #field-atlas .map-feature .map-meta, #field-atlas .map-feature .map-caption, #field-atlas .map-feature .map-scale { z-index: 2; }
+  #field-atlas .places-card { min-height: 430px; }
+  #field-atlas .places-map { position: absolute; inset: 0; background: var(--fa-forest); font: inherit; }
+  #field-atlas .places-legend { display: grid; gap: 0.55rem; margin: 1.6rem 0 0; padding: 1.1rem 0 0; border-top: 1px solid var(--fa-line); list-style: none; }
+  #field-atlas .places-legend li { display: flex; align-items: center; gap: 0.6rem; color: var(--fa-muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+  #field-atlas .places-dot { flex: 0 0 auto; width: 0.7rem; height: 0.7rem; border: 2px solid var(--fa-forest); border-radius: 50%; }
+  #field-atlas .places-dot--study { background: #d48a63; }
+  #field-atlas .places-dot--work { background: #f0c58f; }
+  #field-atlas .places-dot--case { background: #b5c5a5; }
+  #field-atlas .places-map .leaflet-popup-content-wrapper, #field-atlas .places-map .leaflet-popup-tip { background: #fff8e9; color: #20342b; border-radius: 3px; }
+  #field-atlas .places-map .leaflet-popup-content { margin: 0.85rem 1rem; font-size: 0.9rem; line-height: 1.5; }
+  #field-atlas .places-map .leaflet-popup-content strong { display: block; margin-bottom: 0.2rem; font: 400 1.1rem/1.2 Georgia, "Times New Roman", serif; }
+  #field-atlas .places-map .leaflet-popup-content a { color: #a8532d; font-weight: 700; }
+  #field-atlas .places-map .leaflet-control-layers { border: 0; border-radius: 3px; background: #fff8e9; color: #20342b; font-size: 0.78rem; }
 
   #field-atlas .intro, #field-atlas .section-heading { display: grid; grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: end; }
   #field-atlas .intro { align-items: center; padding: 4rem 0; border-bottom: 1px solid var(--fa-line); }
@@ -237,8 +252,8 @@ _styles: |
         <a class="button button-secondary" href="mailto:theorodovitis@gmail.com">Get in touch</a>
       </div>
       <div class="location">
-        <span class="location-label">Based in</span><strong>Salzburg, Austria</strong>
-        <span class="location-label">Working across</span><strong>Forestry · GIS · Earth observation</strong>
+        <span class="location-item"><span class="location-label">Based in</span><strong>Salzburg, Austria</strong></span>
+        <span class="location-item"><span class="location-label">Working across</span><strong>Forestry · GIS · Earth observation</strong></span>
       </div>
     </div>
 
@@ -317,29 +332,63 @@ _styles: |
   <section class="map-feature" aria-labelledby="map-feature-title">
     <div class="map-feature-heading">
       <p class="section-label">FIELD NOTE / 01</p>
-      <h2 id="map-feature-title">A landscape seen from two scales.</h2>
-      <p class="map-feature-note">Ground observations and satellite imagery reveal different layers of the same landscape.</p>
+      <h2 id="map-feature-title">Places that shaped the work.</h2>
+      <p class="map-feature-note">Where I have studied and worked, and the landscapes behind my case studies. Select a point to read more.</p>
+      <ul class="places-legend">
+        <li><span class="places-dot places-dot--study" aria-hidden="true"></span>Studied</li>
+        <li><span class="places-dot places-dot--work" aria-hidden="true"></span>Worked</li>
+        <li><span class="places-dot places-dot--case" aria-hidden="true"></span>Case study</li>
+      </ul>
     </div>
-    <figure class="map-card" aria-labelledby="map-feature-caption">
-      <div class="map-meta"><span>FIELD TO ORBIT</span><span>TOPOGRAPHIC STUDY / 01</span></div>
-      <svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-        <path class="contour" d="M-50 118 C20 55 74 42 122 70 C167 96 165 145 121 171 C72 201 16 188 -17 231 C-44 266 -19 318 39 333 C101 350 138 318 162 277 C190 229 242 219 281 249 C326 284 309 344 269 371 C224 402 171 395 152 441 C135 482 178 527 236 530" />
-        <path class="contour" d="M-32 145 C28 91 77 77 112 99 C149 122 146 154 110 178 C68 206 20 203 -1 239 C-21 273 4 305 47 317 C92 330 122 301 144 266 C171 223 236 198 286 230 C343 267 333 336 291 375 C249 414 195 417 183 450 C171 484 212 515 259 522" />
-        <path class="contour" d="M-12 170 C37 128 79 113 105 130 C131 147 126 168 96 189 C61 214 27 221 15 249 C1 280 26 297 57 302 C88 307 109 282 132 251 C163 207 230 179 289 210 C350 242 355 321 313 370 C275 414 225 436 215 460 C203 489 238 512 282 516" />
-        <path class="contour" d="M332 -35 C382 2 405 45 383 88 C361 130 310 143 300 180 C291 217 334 240 377 228 C425 215 438 168 475 144 C518 116 576 134 601 176 C627 218 599 260 561 279 C525 297 481 293 460 329 C439 366 469 397 515 400 C565 403 606 379 663 397" />
-        <path class="contour" d="M356 -36 C405 -3 424 37 404 74 C384 112 340 126 327 164 C314 201 347 222 385 213 C428 203 451 155 486 135 C521 115 564 129 586 164 C609 199 589 236 552 257 C517 277 471 281 444 316 C413 356 446 385 492 386 C543 387 598 365 659 378" />
-        <path class="contour" d="M378 -40 C423 -10 443 27 425 62 C407 97 367 111 352 148 C337 183 361 204 395 198 C434 191 462 146 494 127 C526 108 554 126 571 154 C589 183 577 215 544 238 C507 263 460 269 428 303 C392 341 421 370 472 373 C527 376 584 353 654 359" />
-        <path class="contour contour-accent" d="M328 254 C365 220 408 208 439 228 C472 249 463 286 429 306 C393 327 351 321 332 354 C314 385 336 411 374 415 C421 420 450 393 481 383 C516 371 547 390 551 419 C555 446 528 464 493 469 C453 474 418 456 391 476 C364 496 372 528 406 548" />
-        <path class="contour" d="M353 267 C383 242 414 235 436 250 C459 266 451 289 425 305 C397 323 362 326 346 353 C330 379 349 397 379 401 C417 406 447 383 478 371 C506 360 526 375 531 398 C536 421 514 439 484 444 C448 450 413 436 385 453 C356 470 356 505 392 534" />
-        <path class="contour" d="M373 279 C397 260 421 259 435 272 C448 284 440 298 420 311 C399 325 374 332 359 354 C346 375 362 385 386 388 C416 392 446 371 475 360 C496 352 511 364 514 383 C518 401 500 414 476 419 C445 425 410 416 380 433 C348 452 341 490 377 520" />
-        <path class="contour contour-accent" d="M60 385 C106 350 155 350 187 376 C220 403 208 441 172 460 C136 480 91 471 68 498 C48 522 60 551 92 565" />
-        <path class="contour" d="M80 399 C117 373 153 371 177 391 C198 410 189 434 161 450 C131 468 99 466 79 487 C61 507 70 532 101 548" />
-        <circle class="map-marker" cx="359" cy="266" r="7" />
-      </svg>
-      <figcaption class="map-caption" id="map-feature-caption"><span>Field knowledge, spatial perspective</span><strong>From ground<br>to the wider view.</strong></figcaption>
-      <div class="map-scale"><span>FIELD</span><span></span><span>ORBIT</span></div>
+    <figure class="map-card places-card">
+      <div class="places-map" id="places-map" role="region" aria-label="Interactive map of places where Theodoros has studied and worked, and his case study sites"></div>
     </figure>
   </section>
+
+  <script>
+    (function () {
+      var places = [
+        { kind: "study", name: "Orestiada, Greece", lat: 41.503, lng: 26.531, text: "Democritus University of Thrace · Forestry and Management of Environment and Natural Resources, 2015–2022" },
+        { kind: "work", name: "Edessa, Greece", lat: 40.802, lng: 22.045, text: "Pella Forestry Directorate · Forester &amp; GIS Analyst, 2023–2026 · Forestry intern, 2019" },
+        { kind: "study", name: "Salzburg, Austria", lat: 47.809, lng: 13.055, text: "University of Salzburg · Copernicus Master in Digital Earth, 2026–present" },
+        { kind: "study", name: "Olomouc, Czech Republic", lat: 49.594, lng: 17.251, text: "Palacký University Olomouc · Copernicus Master in Digital Earth partner university" },
+        { kind: "case", name: "Thessaly, Greece", lat: 39.64, lng: 22.42, text: "Case study 01 · Storm Daniel flood response, 2023", url: "{{ '/projects/storm-daniel/' | relative_url }}" },
+        { kind: "case", name: "Chiemsee, Germany", lat: 47.87, lng: 12.43, text: "Case study 02 · Comparing segmentation approaches", url: "{{ '/projects/chiemsee-segmentation/' | relative_url }}" }
+      ];
+      var colours = { study: "#d48a63", work: "#f0c58f", case: "#b5c5a5" };
+      var journey = [[41.503, 26.531], [40.802, 22.045], [47.809, 13.055]];
+      function init() {
+        var el = document.getElementById("places-map");
+        if (!el || !window.L || el._leaflet_id) return;
+        var map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true });
+        var mapTiles = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+          subdomains: "abcd",
+          maxZoom: 19,
+          attribution: "&copy; OpenStreetMap contributors &copy; CARTO"
+        });
+        var satellite = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+          maxZoom: 18,
+          attribution: "Imagery &copy; Esri, Maxar, Earthstar Geographics"
+        });
+        mapTiles.addTo(map);
+        L.control.layers({ Map: mapTiles, Satellite: satellite }, null, { position: "topright" }).addTo(map);
+        L.polyline(journey, { color: "#d48a63", weight: 1.5, opacity: 0.8, dashArray: "4 6" }).addTo(map);
+        var bounds = [];
+        places.forEach(function (p) {
+          var html = "<strong>" + p.name + "</strong>" + p.text;
+          if (p.url) html += '<br><a href="' + p.url + '">Read the case study →</a>';
+          L.circleMarker([p.lat, p.lng], { radius: 7, color: "#1e3b30", weight: 2, fillColor: colours[p.kind], fillOpacity: 1 })
+            .bindPopup(html)
+            .bindTooltip(p.name, { direction: "top", offset: [0, -6] })
+            .addTo(map);
+          bounds.push([p.lat, p.lng]);
+        });
+        map.fitBounds(bounds, { padding: [36, 36] });
+      }
+      if (document.readyState === "complete") init();
+      else window.addEventListener("load", init);
+    })();
+  </script>
 
   <section class="contact" aria-labelledby="contact-title">
     <div>
