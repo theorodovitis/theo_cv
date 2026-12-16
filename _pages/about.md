@@ -170,9 +170,11 @@ _styles: |
   #field-atlas .places-dot--work { background: #f0c58f; }
   #field-atlas .places-dot--case { background: #b5c5a5; }
   #field-atlas .places-map .leaflet-popup-content-wrapper, #field-atlas .places-map .leaflet-popup-tip { background: #fff8e9; color: #20342b; border-radius: 3px; }
-  #field-atlas .places-map .leaflet-popup-content { margin: 0.85rem 1rem; font-size: 0.9rem; line-height: 1.5; }
-  #field-atlas .places-map .leaflet-popup-content strong { display: block; margin-bottom: 0.2rem; font: 400 1.1rem/1.2 Georgia, "Times New Roman", serif; }
+  #field-atlas .places-map .leaflet-popup-content { margin: 0.85rem 1rem; color: #3f5148; font-size: 0.9rem; line-height: 1.5; }
+  #field-atlas .places-map .leaflet-popup-content strong { display: block; margin-bottom: 0.2rem; color: #20342b; font: 400 1.1rem/1.2 Georgia, "Times New Roman", serif; }
   #field-atlas .places-map .leaflet-popup-content a { color: #a8532d; font-weight: 700; }
+  #field-atlas .places-map .leaflet-bar { border: 0; }
+  #field-atlas .places-map .leaflet-bar a { border-bottom-color: #d8d2c2; background: #fff8e9; color: #20342b; }
   #field-atlas .places-map .leaflet-control-layers { border: 0; border-radius: 3px; background: #fff8e9; color: #20342b; font-size: 0.78rem; }
 
   #field-atlas .intro, #field-atlas .section-heading { display: grid; grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: end; }
