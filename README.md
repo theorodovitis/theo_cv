@@ -16,7 +16,7 @@ A professional home for my work in forestry, geospatial analysis, and Earth obse
 - **Email and public profiles:** `_data/socials.yml`
 - **Website title, address, and published pages:** `_config.yml`
 
-To add a project, create its detail page in `_pages/`, add that file to the explicit `include` list in `_config.yml`, and add a summary card linking to its page in `_pages/projects.md`. The Projects page contains one example card and the Storm Daniel detail page to use as a pattern.
+To add a project, create its detail page in `_pages/`, add that file to the explicit `include` list in `_config.yml`, and add a summary card linking to its page in `_pages/projects.md`. The existing Projects cards and the Storm Daniel detail page can be used as a pattern.
 
 ## A beginner-friendly GitHub workflow
 
