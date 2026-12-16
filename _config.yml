@@ -10,7 +10,7 @@ contact_note: ""
 description: >
   Forester and geospatial analyst working across GIS, forest mapping, and Earth observation. Currently pursuing the Copernicus Master in Digital Earth.
 footer_text: |
-  <div class="portfolio-footer-credit">Theodoros Rodovitis · Forestry, geospatial analysis, and Earth observation.</div>
+  <div class="portfolio-footer-credit">Forestry, geospatial analysis, and Earth observation.</div>
   <p style="margin: 1.4rem 0 0.6rem; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase;">Copernicus Master in Digital Earth · Programme and funding partners</p>
   <div role="group" aria-label="Programme and funding partners" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: clamp(1rem, 3vw, 2.25rem); width: min(100%, 58rem); margin: 0.75rem auto 0; padding: 1rem 1.25rem; ">
     <img src="/theo_cv/assets/img/affiliations/copernicus-master-digital-earth-transparent.png" alt="Copernicus Master in Digital Earth" loading="eager" style="display: block; width: auto; max-width: min(100%, 180px); max-height: 60px; object-fit: contain; filter: brightness(1.7);">

@@ -237,7 +237,7 @@ _styles: |
         <a class="button button-secondary" href="mailto:theorodovitis@gmail.com">Get in touch</a>
       </div>
       <div class="location">
-        <span class="location-label">Based in</span><strong>SZB,Austria</strong>
+        <span class="location-label">Based in</span><strong>Salzburg, Austria</strong>
         <span class="location-label">Working across</span><strong>Forestry · GIS · Earth observation</strong>
       </div>
     </div>

@@ -125,6 +125,8 @@ _styles: |
     .post { padding-right: 1rem; padding-left: 1rem; }
     #daniel-case .hero { grid-template-columns: 1fr; }
     #daniel-case .hero-stamp { display: none; }
+    #daniel-case figcaption { flex-wrap: wrap; }
+    #daniel-case figcaption > span:nth-child(2) { flex: 1 1 100%; }
     #daniel-case .section-heading, #daniel-case .pairing, #daniel-case .synthesis, #daniel-case .radar-interpretation, #daniel-case .event-context-copy { grid-template-columns: 1fr; }
     #daniel-case .geo-scene-pair { grid-template-columns: 1fr; }
     #daniel-case .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
