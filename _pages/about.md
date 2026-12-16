@@ -77,15 +77,15 @@ _styles: |
   #field-atlas .atlas-name {
     margin: 0 0 1.15rem;
     color: var(--fa-ink);
-    font: 400 clamp(3.2rem, 7vw, 6.15rem)/0.91 Georgia, "Times New Roman", serif;
+    font: 400 var(--type-display)/.98 Georgia, "Times New Roman", serif;
     letter-spacing: -0.065em;
   }
   #field-atlas .atlas-name span { display: block; color: var(--fa-clay); font-style: italic; }
   #field-atlas .atlas-role { margin: 0 0 1.4rem; color: var(--fa-muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; line-height: 1.8; text-transform: uppercase; }
-  #field-atlas .atlas-lede { max-width: 34rem; margin: 0; color: var(--fa-ink); font: 400 clamp(1.25rem, 2.2vw, 1.65rem)/1.45 Georgia, "Times New Roman", serif; }
+  #field-atlas .atlas-lede { max-width: 34rem; margin: 0; color: var(--fa-ink); font: 400 var(--type-body)/var(--type-body-leading) Georgia, "Times New Roman", serif; }
 
   #field-atlas .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 2rem 0 2.2rem; }
-  #field-atlas .button { display: inline-flex; align-items: center; gap: 0.65rem; min-height: 2.9rem; padding: 0.75rem 1.1rem; border: 1px solid var(--fa-forest); font-size: 0.83rem; font-weight: 700; transition: 160ms ease; }
+  #field-atlas .button { display: inline-flex; align-items: center; gap: 0.65rem; min-height: 2.9rem; padding: 0.75rem 1.1rem; border: 1px solid var(--fa-forest); font-size: var(--type-body); font-weight: 700; transition: 160ms ease; }
   #field-atlas .button:hover { transform: translateY(-2px); }
   #field-atlas .button-primary { background: var(--fa-forest); color: #fbf8ef; }
   #field-atlas .button-primary:hover { border-color: var(--fa-clay); background: var(--fa-clay); color: #fffaf3; }
@@ -93,7 +93,7 @@ _styles: |
   #field-atlas .button-secondary:hover { border-color: var(--fa-clay); color: var(--fa-clay); }
 
   #field-atlas .location { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; padding-top: 1.1rem; border-top: 1px solid var(--fa-line); }
-  #field-atlas .location strong { color: var(--fa-ink); font-size: 0.9rem; }
+  #field-atlas .location strong { color: var(--fa-ink); font-size: var(--type-body); }
   #field-atlas .location-label { font-size: 0.62rem; }
 
   #field-atlas .map-card { position: relative; min-height: 430px; margin: 0; overflow: hidden; border-radius: 3px; background: var(--fa-forest); color: #f5f0e2; }
@@ -104,7 +104,7 @@ _styles: |
   #field-atlas .map-marker { fill: #f0c58f; stroke: #1e3b30; stroke-width: 6; vector-effect: non-scaling-stroke; }
   #field-atlas .map-caption { position: absolute; right: 1.3rem; bottom: 3.35rem; left: 1.3rem; display: flex; flex-direction: column; gap: 0.45rem; }
   #field-atlas .map-caption span { color: #c4cfbd; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
-  #field-atlas .map-caption strong { color: #fff8e9; font: 400 clamp(1.9rem, 3.4vw, 2.6rem)/1.05 Georgia, "Times New Roman", serif; }
+  #field-atlas .map-caption strong { color: #fff8e9; font: 400 var(--type-subsection)/1.05 Georgia, "Times New Roman", serif; }
   #field-atlas .map-scale { position: absolute; right: 1.3rem; bottom: 1.25rem; left: 1.3rem; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.75rem; color: #c4cfbd; font-size: 0.58rem; }
   #field-atlas .map-scale span:nth-child(2) { height: 1px; background: linear-gradient(90deg, #d48a63, #b5c5a5); }
 
@@ -155,8 +155,8 @@ _styles: |
     padding: 3.5rem 0;
     border-bottom: 1px solid var(--fa-line);
   }
-  #field-atlas .map-feature h2 { margin: 0; color: var(--fa-ink); font: 400 clamp(2rem, 4vw, 3rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -0.04em; }
-  #field-atlas .map-feature-note { margin: 1rem 0 0; color: var(--fa-muted); font-size: 0.95rem; line-height: 1.7; }
+  #field-atlas .map-feature h2 { margin: 0; color: var(--fa-ink); font: 400 var(--type-section)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -0.04em; }
+  #field-atlas .map-feature-note { margin: 1rem 0 0; color: var(--fa-muted); font-size: var(--type-body); line-height: var(--type-body-leading); }
   #field-atlas .map-feature .map-card { min-height: 340px; }
   #field-atlas .map-feature .map-meta, #field-atlas .map-feature .map-caption, #field-atlas .map-feature .map-scale { z-index: 2; }
 
@@ -166,12 +166,12 @@ _styles: |
   #field-atlas .section-title-line { display: flex; align-items: baseline; gap: 0.85rem; }
   #field-atlas .section-title-line .section-label { flex: 0 0 auto; margin: 0; color: var(--fa-clay); font-size: 0.78rem; }
   #field-atlas .intro h2, #field-atlas .contact h2 {
-    margin: 0; color: var(--fa-ink); font: 400 clamp(2rem, 4vw, 3rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -0.04em;
+    margin: 0; color: var(--fa-ink); font: 400 var(--type-section)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -0.04em;
   }
-  #field-atlas .intro .section-title-line h2 { margin: 0; color: var(--fa-clay); font: 400 clamp(2.6rem, 5vw, 3.5rem)/1 Georgia, "Times New Roman", serif; letter-spacing: -0.055em; }
-  #field-atlas .section h2 { margin: 0; color: var(--fa-clay); font: 400 clamp(2.6rem, 5vw, 3.5rem)/1 Georgia, "Times New Roman", serif; letter-spacing: -0.055em; }
-  #field-atlas .section-tagline { margin: .55rem 0 0; color: var(--fa-muted); font: italic 400 clamp(1rem, 1.6vw, 1.15rem)/1.4 Georgia, "Times New Roman", serif; }
-  #field-atlas .intro-copy p { margin: 0 0 1rem; color: var(--fa-muted); font-size: 1rem; line-height: 1.8; }
+  #field-atlas .intro .section-title-line h2 { margin: 0; color: var(--fa-clay); font: 400 var(--type-section)/1 Georgia, "Times New Roman", serif; letter-spacing: -0.055em; }
+  #field-atlas .section h2 { margin: 0; color: var(--fa-clay); font: 400 var(--type-section)/1 Georgia, "Times New Roman", serif; letter-spacing: -0.055em; }
+  #field-atlas .section-tagline { margin: .55rem 0 0; color: var(--fa-muted); font: italic 400 var(--type-body)/var(--type-body-leading) Georgia, "Times New Roman", serif; }
+  #field-atlas .intro-copy p { margin: 0 0 1rem; color: var(--fa-muted); font-size: var(--type-body); line-height: var(--type-body-leading); }
   #field-atlas .intro-copy p:last-child { margin-bottom: 0; }
   #field-atlas .section { padding: 4rem 0; border-bottom: 1px solid var(--fa-line); }
   #field-atlas .section-heading { margin-bottom: 2.4rem; }
@@ -181,14 +181,14 @@ _styles: |
   #field-atlas .timeline:last-child { border-bottom: 1px solid var(--fa-line); }
   #field-atlas .timeline-date { color: var(--fa-clay); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
   #field-atlas .timeline-place { display: block; margin-top: 0.4rem; color: var(--fa-muted); font-size: 0.84rem; font-weight: 400; letter-spacing: 0; text-transform: none; }
-  #field-atlas .timeline h3, #field-atlas .study h3, #field-atlas .method h3 { margin: 0 0 0.45rem; color: var(--fa-ink); font: 400 1.45rem/1.2 Georgia, "Times New Roman", serif; }
-  #field-atlas .organization { margin: 0 0 0.9rem; color: var(--fa-muted); font-size: 0.88rem; font-weight: 700; }
-  #field-atlas .detail { margin: 0 0 0.5rem; color: var(--fa-muted); font-size: 0.96rem; line-height: 1.7; }
+  #field-atlas .timeline h3, #field-atlas .study h3, #field-atlas .method h3 { margin: 0 0 0.45rem; color: var(--fa-ink); font: 400 var(--type-subsection)/1.2 Georgia, "Times New Roman", serif; }
+  #field-atlas .organization { margin: 0 0 0.9rem; color: var(--fa-muted); font-size: var(--type-body); font-weight: 700; }
+  #field-atlas .detail { margin: 0 0 0.5rem; color: var(--fa-muted); font-size: var(--type-body); line-height: var(--type-body-leading); }
 
   #field-atlas .study-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   #field-atlas .study { padding: 1.5rem; border: 1px solid var(--fa-line); background: var(--fa-panel); }
   #field-atlas .study-date { display: block; margin-bottom: 1.5rem; color: var(--fa-clay); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
-  #field-atlas .study p, #field-atlas .method p { margin: 0; color: var(--fa-muted); font-size: 0.9rem; line-height: 1.65; }
+  #field-atlas .study p, #field-atlas .method p { margin: 0; color: var(--fa-muted); font-size: var(--type-body); line-height: var(--type-body-leading); }
   #field-atlas .methods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--fa-line); border-bottom: 1px solid var(--fa-line); }
   #field-atlas .method { min-height: 145px; padding: 1.3rem 1.3rem 1.3rem 0; }
   #field-atlas .method + .method { padding-left: 1.3rem; border-left: 1px solid var(--fa-line); }
@@ -198,8 +198,8 @@ _styles: |
   #field-atlas .contact { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-top: 4rem; padding: 2.2rem; background: var(--fa-forest); color: #f5f0e2; }
   #field-atlas .contact .section-label { color: #d48a63; }
   #field-atlas .contact h2 { max-width: 30rem; color: #fff8e9; }
-  #field-atlas .contact p { margin: 0.8rem 0 0; color: #d4dfd1; line-height: 1.65; }
-  #field-atlas .contact-link { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 0.75rem; padding: 0.9rem 1.1rem; border: 1px solid #d6e0d0; color: #fff8e9; font-size: 0.85rem; font-weight: 700; }
+  #field-atlas .contact p { margin: 0.8rem 0 0; color: #d4dfd1; font-size: var(--type-body); line-height: var(--type-body-leading); }
+  #field-atlas .contact-link { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 0.75rem; padding: 0.9rem 1.1rem; border: 1px solid #d6e0d0; color: #fff8e9; font-size: var(--type-body); font-weight: 700; }
   #field-atlas .contact-links { display: flex; flex-wrap: wrap; gap: 0.7rem; }
   #field-atlas .contact-link:hover { border-color: #d48a63; color: #f0bd9b; }
   #field-atlas .contact-link--quiet { border-color: #698074; color: #d4dfd1; }

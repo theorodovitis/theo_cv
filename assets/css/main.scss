@@ -33,6 +33,17 @@
 @use "teachings";
 @use "typograms";
 
+/* Shared type scale: consistent across the home page and project case studies. */
+:root {
+  --type-display: clamp(2.5rem, 5.2vw, 4.6rem);
+  --type-section: clamp(1.7rem, 3vw, 2.45rem);
+  --type-subsection: clamp(1.2rem, 1.8vw, 1.5rem);
+  --type-body: 1rem;
+  --type-body-leading: 1.75;
+  --type-caption: 0.78rem;
+  --type-label: 0.68rem;
+}
+
 @media (hover: hover) and (min-width: 576px) {
   #navbar .nav-item.dropdown:hover > .dropdown-menu {
     display: block;
