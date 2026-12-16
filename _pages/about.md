@@ -93,14 +93,14 @@ _styles: |
   #field-atlas .button-secondary { border-color: var(--fa-line); color: var(--fa-ink); }
   #field-atlas .button-secondary:hover { border-color: var(--fa-clay); color: var(--fa-clay); }
 
-  #field-atlas .location { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; padding-top: 1.1rem; border-top: 1px solid var(--fa-line); }
-  #field-atlas .location-item { display: inline-flex; align-items: baseline; gap: 0.4rem; white-space: nowrap; }
-  #field-atlas .location strong { color: var(--fa-ink); font-size: 0.9rem; }
+  #field-atlas .location { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 0.9rem; padding-top: 1.1rem; border-top: 1px solid var(--fa-line); }
+  #field-atlas .location-item { display: inline-flex; align-items: baseline; gap: 0.35rem; white-space: nowrap; }
+  #field-atlas .location strong { color: var(--fa-ink); font-size: 0.875rem; }
   #field-atlas .location-label { font-size: 0.62rem; }
 
   #field-atlas .map-card { position: relative; min-height: 430px; margin: 0; overflow: hidden; border-radius: 3px; background: var(--fa-forest); color: #f5f0e2; }
   #field-atlas .map-meta { position: absolute; z-index: 1; top: 1.2rem; right: 1.25rem; left: 1.25rem; display: flex; justify-content: space-between; color: #c4cfbd; font-size: 0.62rem; }
-  #field-atlas .map-card svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #field-atlas .map-card > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
   #field-atlas .contour { fill: none; stroke: #b5c5a5; stroke-width: 1.15; opacity: 0.68; vector-effect: non-scaling-stroke; }
   #field-atlas .contour-accent { stroke: #d48a63; opacity: 0.82; }
   #field-atlas .map-marker { fill: #f0c58f; stroke: #1e3b30; stroke-width: 6; vector-effect: non-scaling-stroke; }
@@ -361,12 +361,12 @@ _styles: |
         var el = document.getElementById("places-map");
         if (!el || !window.L || el._leaflet_id) return;
         var map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true });
-        var mapTiles = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-          subdomains: "abcd",
-          maxZoom: 19,
-          attribution: "&copy; OpenStreetMap contributors &copy; CARTO"
-        });
-        var satellite = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+        var esri = "https://server.arcgisonline.com/ArcGIS/rest/services/";
+        var mapTiles = L.layerGroup([
+          L.tileLayer(esri + "Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", { maxZoom: 16, attribution: "Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors" }),
+          L.tileLayer(esri + "Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", { maxZoom: 16 })
+        ]);
+        var satellite = L.tileLayer(esri + "World_Imagery/MapServer/tile/{z}/{y}/{x}", {
           maxZoom: 18,
           attribution: "Imagery &copy; Esri, Maxar, Earthstar Geographics"
         });
