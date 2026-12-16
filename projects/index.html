@@ -26,12 +26,12 @@ body { background: var(--fa-paper); color: var(--fa-ink); }
 .post-header { display: none; }
 #project-index, #project-index * { box-sizing: border-box; }
 #project-index { color: var(--fa-ink); }
-#project-index .eyebrow { margin: 0; color: var(--fa-clay); font-size: .68rem; font-weight: 750; letter-spacing: .15em; line-height: 1.5; text-transform: uppercase; }
+#project-index .eyebrow { margin: 0; color: var(--fa-clay); font-size: var(--type-label); font-weight: 750; letter-spacing: .15em; line-height: 1.5; text-transform: uppercase; }
 #project-index .intro { padding: 1.25rem 0 2.2rem; border-bottom: 1px solid var(--fa-line); }
 #project-index .intro-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .7fr); gap: 2rem; align-items: end; padding-top: .75rem; }
-#project-index h1 { margin: 0; color: var(--fa-ink); font: 400 clamp(3.2rem, 8vw, 6.2rem)/.95 Georgia, "Times New Roman", serif; letter-spacing: -.055em; }
+#project-index h1 { margin: 0; color: var(--fa-ink); font: 400 var(--type-display)/.98 Georgia, "Times New Roman", serif; letter-spacing: -.055em; }
 #project-index h1 span { color: var(--fa-clay); }
-#project-index .intro-copy { max-width: 440px; margin: 0 0 .35rem; color: var(--fa-muted); font: 400 clamp(1rem, 1.55vw, 1.18rem)/1.7 Georgia, "Times New Roman", serif; }
+#project-index .intro-copy { max-width: 440px; margin: 0 0 .35rem; color: var(--fa-muted); font: 400 var(--type-body)/var(--type-body-leading) Georgia, "Times New Roman", serif; }
 #project-index .collection-line { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; padding-top: 1.1rem; color: var(--fa-muted); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; }
 #project-index .collection-line strong { color: var(--fa-ink); }
 #project-index .collection-note { margin-left: auto; font-size: .72rem; letter-spacing: 0; text-transform: none; }
@@ -42,13 +42,13 @@ body { background: var(--fa-paper); color: var(--fa-ink); }
 #project-index .project-image { position: relative; z-index: 0; min-height: 320px; aspect-ratio: 1.55; margin: 0; overflow: hidden; background: var(--fa-forest); }
 #project-index .project-card--chiemsee .project-image { background: #0c2024; }
 #project-index .project-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
-#project-index .project-image figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 2.2rem 1.1rem .85rem; background: linear-gradient(transparent, rgba(13, 23, 18, .8)); color: #fff; font-size: .68rem; letter-spacing: .04em; }
+#project-index .project-image figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 2.2rem 1.1rem .85rem; background: linear-gradient(transparent, rgba(13, 23, 18, .8)); color: #fff; font-size: var(--type-label); letter-spacing: .04em; }
 #project-index .project-copy { position: relative; z-index: 1; display: flex; min-width: 0; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(1.5rem, 4vw, 3.2rem); background: var(--global-card-bg-color); }
-#project-index .project-copy h2 { margin: .8rem 0 1rem; color: var(--fa-ink); font: 400 clamp(1.9rem, 4vw, 3rem)/1.05 Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
+#project-index .project-copy h2 { margin: .8rem 0 1rem; color: var(--fa-ink); font: 400 var(--type-section)/1.08 Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
 #project-index .project-copy h2 em { color: var(--fa-clay); font-weight: 400; }
-#project-index .project-copy p { max-width: 470px; margin: 0; color: var(--fa-muted); font-size: .88rem; line-height: 1.75; }
+#project-index .project-copy p { max-width: 470px; margin: 0; color: var(--fa-muted); font-size: var(--type-body); line-height: var(--type-body-leading); }
 #project-index .project-tags { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1.3rem 0 1.5rem; padding: 0; list-style: none; }
-#project-index .project-tags li { padding: .38rem .55rem; border: 1px solid var(--fa-line); color: var(--fa-muted); font-size: .64rem; line-height: 1.3; }
+#project-index .project-tags li { padding: .38rem .55rem; border: 1px solid var(--fa-line); color: var(--fa-muted); font-size: var(--type-label); line-height: 1.4; }
 #project-index .project-cta { display: inline-flex; align-items: center; gap: .65rem; margin-top: auto; color: var(--fa-clay); font-size: .72rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
 #project-index .project-cta span { transition: transform .2s ease; }
 #project-index .project-card:hover .project-cta span { transform: translateX(4px); }
