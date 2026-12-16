@@ -180,7 +180,7 @@ _styles: |
   #field-atlas .timeline { display: grid; grid-template-columns: minmax(160px, 0.8fr) minmax(0, 1.2fr); gap: 1rem clamp(2rem, 5vw, 5rem); padding: 1.5rem 0; border-top: 1px solid var(--fa-line); }
   #field-atlas .timeline:last-child { border-bottom: 1px solid var(--fa-line); }
   #field-atlas .timeline-date { color: var(--fa-clay); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-  #field-atlas .timeline-place { display: block; margin-top: 0.4rem; color: var(--fa-muted); font-size: 0.84rem; font-weight: 400; letter-spacing: 0; text-transform: none; }
+  #field-atlas .timeline-place { display: block; margin-top: 0.4rem; color: var(--fa-ink); font-size: var(--type-body); font-weight: 600; letter-spacing: 0; line-height: 1.4; text-transform: none; }
   #field-atlas .timeline h3, #field-atlas .study h3, #field-atlas .method h3 { margin: 0 0 0.45rem; color: var(--fa-ink); font: 400 var(--type-subsection)/1.2 Georgia, "Times New Roman", serif; }
   #field-atlas .organization { margin: 0 0 0.9rem; color: var(--fa-muted); font-size: var(--type-body); font-weight: 700; }
   #field-atlas .detail { margin: 0 0 0.5rem; color: var(--fa-muted); font-size: var(--type-body); line-height: var(--type-body-leading); }
@@ -278,6 +278,7 @@ _styles: |
         <p class="organization">Pella Forestry Directorate · Land Registry Department</p>
         <p class="detail">Maintained and improved forest-map accuracy through spatial analysis and data correction.</p>
         <p class="detail">Updated geospatial datasets and analyzed forest boundaries using field assessments and satellite imagery.</p>
+        <p class="detail">Public service and communication: Responded to public enquiries and requests related to forest-map information.</p>
       </div>
     </article>
     <article class="timeline">
@@ -346,7 +347,7 @@ _styles: |
       <h2 id="contact-title">Let’s map the next question.</h2>
       <p>For research, geospatial, or environmental collaboration, get in touch.</p>
     </div>
-    <div class="contact-links"><a class="contact-link" href="mailto:theorodovitis@gmail.com">Email Theodoros <span aria-hidden="true">↗</span></a><a class="contact-link contact-link--quiet" href="https://github.com/theorodovitis" rel="noopener" target="_blank">GitHub profile <span aria-hidden="true">↗</span></a></div>
+    <div class="contact-links"><a class="contact-link" href="mailto:theorodovitis@gmail.com">Email Theodoros <span aria-hidden="true">↗</span></a><a class="contact-link contact-link--quiet" href="https://github.com/theorodovitis" rel="noopener" target="_blank">GitHub profile <span aria-hidden="true">↗</span></a><a class="contact-link contact-link--quiet" href="https://www.linkedin.com/in/theo-rodovitis-0ab44321a/" rel="noopener" target="_blank">LinkedIn profile <span aria-hidden="true">↗</span></a></div>
   </section>
 </div>
 
