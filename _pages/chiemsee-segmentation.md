@@ -143,11 +143,11 @@ _styles: |
     <div class="reading">
       <div><span class="section-index">03 / Visual comparison</span><h2 id="comparison-title">What changed between the outputs?</h2></div>
       <div>
-        <p>After testing parameter settings, the vegetation and forest representation was prioritized, with water bodies as a secondary target. In the submitted comparison, ArcGIS Pro produced more consistent forest segments based on colour characteristics and clearer outlines in the highlighted areas.</p>
-        <p>The lake was divided into separate parts in the eCognition result, while ArcGIS Pro represented the water as a more unified area.</p>
+        <p>After testing parameter settings, the vegetation and forest representation was prioritized, with water bodies as a secondary target. In the submitted comparison, ArcGIS Pro produced more consistent forest segments based on colour characteristics and clearer outlines in the highlighted areas. eCognition, in turn, mapped the larger vegetation areas as more unified segments.</p>
+        <p>Which result is more suitable depends on the intended output: ArcGIS Pro may be preferable when clearer forest boundaries are needed, while eCognition may be useful when larger vegetation areas should remain more unified. For water, the lake appeared as separate parts in the eCognition result, while ArcGIS Pro represented it as a more unified area.</p>
       </div>
     </div>
-    <p class="scope-note">This is a visual comparison of segmentation outputs. The assignment does not report a quantitative accuracy metric or validation against reference data.</p>
+    <p class="scope-note">This is an experience-based visual comparison of the segmentation outputs. The assignment does not report a quantitative accuracy metric or validation against reference data.</p>
   </section>
 
   <footer class="closing">
