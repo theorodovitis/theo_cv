@@ -109,9 +109,10 @@ _styles: |
   #flood-map .fm-steps button { min-height: 44px; padding: .4rem .5rem; font-size: .82rem; }
   #flood-map .fm-steps button[aria-pressed="true"] { border-color: var(--lamp); color: var(--lamp); }
   #flood-map .fm-water { display: grid; grid-column: 1 / -1; grid-template-columns: auto 1fr auto; gap: .9rem; align-items: center; margin: 0; color: #c6d2cb; font-size: .82rem; }
+  #flood-map .fm-water span, #flood-map .fm-tip span { color: #c6d2cb; }
   #flood-map .fm-water input { width: 100%; height: 28px; margin: 0; accent-color: #5fb2cf; cursor: ew-resize; }
   #flood-map .fm-key { display: flex; grid-column: 1 / -1; flex-wrap: wrap; gap: .4rem 1.3rem; margin: 0; padding: 0; color: #c6d2cb; font-size: .78rem; list-style: none; }
-  #flood-map .fm-key li { display: flex; align-items: center; gap: .45rem; }
+  #flood-map .fm-key li { display: flex; align-items: center; gap: .45rem; color: #c6d2cb; }
   #flood-map .fm-key i { display: inline-block; width: 12px; height: 12px; background: var(--c); }
   #flood-map .fm-key i.line { height: 0; width: 20px; border-top: 2px solid #fff6d8; background: none; }
   #flood-map .fm-key i.dash { border-top-style: dashed; }
