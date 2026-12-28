@@ -42,9 +42,11 @@ _styles: |
   #project-index .project-card:focus-visible { outline: 3px solid var(--fa-clay); outline-offset: 4px; }
   #project-index .project-image { position: relative; z-index: 0; min-height: 320px; aspect-ratio: 1.55; margin: 0; overflow: hidden; background: var(--fa-forest); }
   #project-index .project-card--chiemsee .project-image { background: #0c2024; }
+  #project-index .project-media { display: flex; min-width: 0; flex-direction: column; background: var(--global-card-bg-color); }
   #project-index .project-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
   #project-index .project-image figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 2.2rem 1.1rem .85rem; background: linear-gradient(transparent, rgba(13, 23, 18, .8)); color: #fff; font-size: var(--type-label); letter-spacing: .04em; }
-  #project-index .project-image figcaption small { display: block; margin-top: .25rem; font-size: var(--type-label); letter-spacing: .02em; opacity: .88; }
+  #project-index .project-institution { display: flex; min-height: 76px; align-items: center; padding: .8rem 1.1rem; border-top: 1px solid var(--fa-line); background: var(--global-card-bg-color); }
+  #project-index .project-institution img { display: block; width: 165px; max-width: 100%; height: auto; }
   #project-index .project-copy { position: relative; z-index: 1; display: flex; min-width: 0; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(1.5rem, 4vw, 3.2rem); background: var(--global-card-bg-color); }
   #project-index .project-copy h2 { margin: .8rem 0 1rem; color: var(--fa-ink); font: 400 var(--type-section)/1.08 Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
   #project-index .project-copy h2 em { color: var(--fa-clay); font-weight: 400; }
@@ -80,10 +82,13 @@ _styles: |
   <section class="project-list" aria-label="Selected projects">
     <!-- Add another project card here when its case-study page is ready. -->
     <a class="project-card" href="{{ '/projects/storm-daniel/' | relative_url }}" aria-label="Read the Storm Daniel flood mapping case study">
-      <figure class="project-image">
-        <img src="{{ '/assets/img/projects/storm-daniel-thumbnail.jpg' | relative_url }}" alt="Sentinel‑2 true-colour image of Thessaly around Larissa and the western floodplain, acquired on 10 September 2023." loading="lazy">
-        <figcaption>Sentinel‑2 true colour · Thessaly · 10 September 2023<small>Host institution · University of Salzburg</small></figcaption>
-      </figure>
+      <div class="project-media">
+        <figure class="project-image">
+          <img src="{{ '/assets/img/projects/storm-daniel-thumbnail.jpg' | relative_url }}" alt="Sentinel‑2 true-colour image of Thessaly around Larissa and the western floodplain, acquired on 10 September 2023." loading="lazy">
+          <figcaption>Sentinel‑2 true colour · Thessaly · 10 September 2023</figcaption>
+        </figure>
+        <div class="project-institution"><img src="{{ '/assets/img/affiliations/university-of-salzburg.png' | relative_url }}" alt="University of Salzburg" loading="lazy"></div>
+      </div>
       <div class="project-copy">
         <span class="eyebrow">Case study 01 · Flood response · Thessaly, Greece</span>
         <h2>Reading a flood<br>across <em>sensors.</em></h2>
@@ -97,10 +102,13 @@ _styles: |
       </div>
     </a>
     <a class="project-card project-card--chiemsee" href="{{ '/projects/chiemsee-segmentation/' | relative_url }}" aria-label="Read the Chiemsee image segmentation case study">
-      <figure class="project-image">
-        <img src="{{ '/assets/img/projects/chiemsee-pleiades-thumbnail.png' | relative_url }}" alt="Pléiades satellite image of Chiemsee with Herreninsel and inset detail areas." loading="lazy">
-        <figcaption>Pléiades imagery · Chiemsee<small>Host institution · University of Salzburg</small></figcaption>
-      </figure>
+      <div class="project-media">
+        <figure class="project-image">
+          <img src="{{ '/assets/img/projects/chiemsee-pleiades-thumbnail.png' | relative_url }}" alt="Pléiades satellite image of Chiemsee with Herreninsel and inset detail areas." loading="lazy">
+          <figcaption>Pléiades imagery · Chiemsee</figcaption>
+        </figure>
+        <div class="project-institution"><img src="{{ '/assets/img/affiliations/university-of-salzburg.png' | relative_url }}" alt="University of Salzburg" loading="lazy"></div>
+      </div>
       <div class="project-copy">
         <span class="eyebrow">Case study 02 · Advanced remote sensing · Chiemsee</span>
         <h2>Comparing segmentation<br>approaches at <em>Chiemsee.</em></h2>
