@@ -76,7 +76,7 @@ _styles: |
       <h1 id="projects-title">Projects<span>.</span></h1>
       <p class="intro-copy">Research and applied mapping across remote sensing and geospatial analysis. Each case study brings its data, methods and mapped results together in context.</p>
     </div>
-    <div class="collection-line"><strong>02</strong><span>Detailed case studies</span><span class="collection-note">More projects will be added as they are ready.</span></div>
+    <div class="collection-line"><strong>03</strong><span>Detailed case studies</span><span class="collection-note">More projects will be added as they are ready.</span></div>
   </header>
 
   <section class="project-list" aria-label="Selected projects">
@@ -121,6 +121,25 @@ _styles: |
         <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
       </div>
     </a>
+    <a class="project-card" href="{{ '/projects/flood-access/' | relative_url }}" aria-label="Read the San Donà di Piave flood access case study">
+      <div class="project-media">
+        <figure class="project-image">
+          <img src="{{ '/assets/img/projects/flood-access-thumbnail.jpg' | relative_url }}" alt="Night-style map of San Donà di Piave: buildings glow by walking time to a hospital, flood water covers the outskirts, and buildings that lose access are red." loading="lazy">
+          <figcaption>Walking access in a modelled 100-year flood</figcaption>
+        </figure>
+        <div class="project-institution"><img src="{{ '/assets/img/affiliations/university-of-salzburg.png' | relative_url }}" alt="University of Salzburg" loading="lazy"></div>
+      </div>
+      <div class="project-copy">
+        <span class="eyebrow">Case study 03 · Health access · San Donà di Piave, Italy</span>
+        <h2>Dry, but<br><em>cut off.</em></h2>
+        <p>An interactive map of who can still walk to a hospital when a 100-year flood closes the streets. Almost half of the buildings that lose access are outside the deep water.</p>
+        <ul class="project-tags" aria-label="Project details">
+          <li>OpenStreetMap</li>
+          <li>GloFAS flood depth</li>
+          <li>QGIS · ORS Tools</li>
+        </ul>
+        <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
+      </div>
+    </a>
   </section>
 </main>
-
