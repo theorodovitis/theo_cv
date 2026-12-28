@@ -44,6 +44,7 @@ _styles: |
   #project-index .project-card--chiemsee .project-image { background: #0c2024; }
   #project-index .project-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
   #project-index .project-image figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 2.2rem 1.1rem .85rem; background: linear-gradient(transparent, rgba(13, 23, 18, .8)); color: #fff; font-size: var(--type-label); letter-spacing: .04em; }
+  #project-index .project-image figcaption small { display: block; margin-top: .25rem; font-size: var(--type-label); letter-spacing: .02em; opacity: .88; }
   #project-index .project-copy { position: relative; z-index: 1; display: flex; min-width: 0; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(1.5rem, 4vw, 3.2rem); background: var(--global-card-bg-color); }
   #project-index .project-copy h2 { margin: .8rem 0 1rem; color: var(--fa-ink); font: 400 var(--type-section)/1.08 Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
   #project-index .project-copy h2 em { color: var(--fa-clay); font-weight: 400; }
@@ -81,7 +82,7 @@ _styles: |
     <a class="project-card" href="{{ '/projects/storm-daniel/' | relative_url }}" aria-label="Read the Storm Daniel flood mapping case study">
       <figure class="project-image">
         <img src="{{ '/assets/img/projects/storm-daniel-thumbnail.jpg' | relative_url }}" alt="Sentinel‑2 true-colour image of Thessaly around Larissa and the western floodplain, acquired on 10 September 2023." loading="lazy">
-        <figcaption>Sentinel‑2 true colour · Thessaly · 10 September 2023</figcaption>
+        <figcaption>Sentinel‑2 true colour · Thessaly · 10 September 2023<small>Host institution · University of Salzburg</small></figcaption>
       </figure>
       <div class="project-copy">
         <span class="eyebrow">Case study 01 · Flood response · Thessaly, Greece</span>
@@ -98,7 +99,7 @@ _styles: |
     <a class="project-card project-card--chiemsee" href="{{ '/projects/chiemsee-segmentation/' | relative_url }}" aria-label="Read the Chiemsee image segmentation case study">
       <figure class="project-image">
         <img src="{{ '/assets/img/projects/chiemsee-pleiades-thumbnail.png' | relative_url }}" alt="Pléiades satellite image of Chiemsee with Herreninsel and inset detail areas." loading="lazy">
-        <figcaption>Pléiades imagery · Chiemsee</figcaption>
+        <figcaption>Pléiades imagery · Chiemsee<small>Host institution · University of Salzburg</small></figcaption>
       </figure>
       <div class="project-copy">
         <span class="eyebrow">Case study 02 · Advanced remote sensing · Chiemsee</span>
