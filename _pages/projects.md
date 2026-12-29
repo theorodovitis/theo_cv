@@ -101,26 +101,6 @@ _styles: |
         <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
       </div>
     </a>
-    <a class="project-card project-card--chiemsee" href="{{ '/projects/chiemsee-segmentation/' | relative_url }}" aria-label="Read the Chiemsee image segmentation case study">
-      <div class="project-media">
-        <figure class="project-image">
-          <img src="{{ '/assets/img/projects/chiemsee-pleiades-thumbnail.png' | relative_url }}" alt="Pléiades satellite image of Chiemsee with Herreninsel and inset detail areas." loading="lazy">
-          <figcaption>Pléiades imagery · Chiemsee</figcaption>
-        </figure>
-        <div class="project-institution"><img src="{{ '/assets/img/affiliations/university-of-salzburg.png' | relative_url }}" alt="University of Salzburg" loading="lazy"></div>
-      </div>
-      <div class="project-copy">
-        <span class="eyebrow">Case study 02 · Advanced remote sensing · Chiemsee</span>
-        <h2>Comparing segmentation<br>approaches at <em>Chiemsee.</em></h2>
-        <p>A visual comparison of eCognition multiresolution segmentation and ArcGIS Pro Segment Mean Shift on Pléiades imagery, focused on delineating forest and vegetation before large water bodies.</p>
-        <ul class="project-tags" aria-label="Project details">
-          <li>Pléiades imagery</li>
-          <li>eCognition MRS</li>
-          <li>ArcGIS Pro</li>
-        </ul>
-        <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
-      </div>
-    </a>
     <a class="project-card" href="{{ '/projects/flood-access/' | relative_url }}" aria-label="Read the San Donà di Piave flood access case study">
       <div class="project-media">
         <figure class="project-image">
@@ -137,6 +117,26 @@ _styles: |
           <li>OpenStreetMap</li>
           <li>GloFAS flood depth</li>
           <li>QGIS · ORS Tools</li>
+        </ul>
+        <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
+      </div>
+    </a>
+    <a class="project-card project-card--chiemsee" href="{{ '/projects/chiemsee-segmentation/' | relative_url }}" aria-label="Read the Chiemsee image segmentation case study">
+      <div class="project-media">
+        <figure class="project-image">
+          <img src="{{ '/assets/img/projects/chiemsee-pleiades-thumbnail.png' | relative_url }}" alt="Pléiades satellite image of Chiemsee with Herreninsel and inset detail areas." loading="lazy">
+          <figcaption>Pléiades imagery · Chiemsee</figcaption>
+        </figure>
+        <div class="project-institution"><img src="{{ '/assets/img/affiliations/university-of-salzburg.png' | relative_url }}" alt="University of Salzburg" loading="lazy"></div>
+      </div>
+      <div class="project-copy">
+        <span class="eyebrow">Case study 02 · Advanced remote sensing · Chiemsee</span>
+        <h2>Comparing segmentation<br>approaches at <em>Chiemsee.</em></h2>
+        <p>A visual comparison of eCognition multiresolution segmentation and ArcGIS Pro Segment Mean Shift on Pléiades imagery, focused on delineating forest and vegetation before large water bodies.</p>
+        <ul class="project-tags" aria-label="Project details">
+          <li>Pléiades imagery</li>
+          <li>eCognition MRS</li>
+          <li>ArcGIS Pro</li>
         </ul>
         <span class="project-cta">Explore case study <span aria-hidden="true">↗</span></span>
       </div>
