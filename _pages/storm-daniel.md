@@ -227,9 +227,34 @@ _styles: |
     <div class="hero-stamp" aria-label="Six satellite observation dates, 31 August to 15 September 2023"><span><strong>06</strong> satellite<br>observation dates<br>31 Aug – 15 Sep</span></div>
   </header>
 
+  <section class="section" aria-labelledby="context-title">
+    <div class="section-heading context-heading">
+      <div><span class="section-index">01 / Event context</span><h2 id="context-title">Storm Daniel<br>in Thessaly.</h2></div>
+      <div class="context-copy">
+        <p>In this report, we focus on an extreme flood event that occurred in Greece in 2023, specifically in the Thessaly region. The hazard was classified as a once-in-a-1000-year weather event (Storm “Daniel”) that hit the region from 5 to 7 September. Some areas received over 500 mm of rain within 10 hours, submerging villages and leaving hundreds of people in an emergency situation.</p>
+        <p>Special attention was given to Lake Karla reservoir because of an observation a week after the initial storm. According to the article by <a href="https://doi.org/10.3390/rs17101750" target="_blank" rel="noopener">Falaras et al. (2025)</a>, a failure in a Pineios River embankment on 12 September 2023 caused inundation in several areas around Lake Karla. Therefore, the Sentinel‑1 acquisition date was set to 13 September to try to spot this change.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sequence-title">
+    <div class="section-heading">
+      <div><span class="section-index">02 / Observation sequence</span><h2 id="sequence-title">Satellite observations<br>through time.</h2></div>
+      <p>The assignments captured different moments in the event and covered different parts of Thessaly. This sequence gives the work a shared timeline that illuminates the evolution of the flood. The optical images of 31 August and 15 September were added for the interactive map, as a reference before the storm and a check after it.</p>
+    </div>
+    <div class="timeline" aria-label="Satellite observation timeline">
+      <div class="timepoint"><time datetime="2023-08-31">31 August</time><strong>Optical reference</strong><span>Sentinel‑2 image before the storm</span></div>
+      <div class="timepoint"><time datetime="2023-09-01">01 September</time><strong>Radar baseline</strong><span>Sentinel‑1 pre-event reference</span></div>
+      <div class="timepoint"><time datetime="2023-09-07">07 September</time><strong>Radar observation</strong><span>Sentinel‑1 geohumanitarian assignment</span></div>
+      <div class="timepoint"><time datetime="2023-09-10">10 September</time><strong>Optical scene</strong><span>Sentinel‑2B classification in western Thessaly</span></div>
+      <div class="timepoint"><time datetime="2023-09-13">13 September</time><strong>Radar response</strong><span>Sentinel‑1 post-event comparison</span></div>
+      <div class="timepoint"><time datetime="2023-09-15">15 September</time><strong>Optical check</strong><span>Sentinel‑2 image, partly under cloud and haze</span></div>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="map-title">
     <div class="section-heading">
-      <div><span class="section-index">01 / Interactive map</span><h2 id="map-title">Two weeks of water<br>in Thessaly.</h2></div>
+      <div><span class="section-index">03 / Interactive map</span><h2 id="map-title">Two weeks of water<br>in Thessaly.</h2></div>
       <p>Play the story, drag the divider to compare two dates, or point at any place to read what each satellite saw there.</p>
     </div>
     <link rel="stylesheet" href="{{ '/assets/leaflet/leaflet.min.css' | relative_url }}">
@@ -295,31 +320,6 @@ _styles: |
     </tbody>
     </table>
     <p class="note"><strong>Limits.</strong> The map shows water at the time of each image, not the peak of the flood or its depth. Radar can miss water under trees, crops and between buildings, and smooth bare ground can look like water. There are no field observations, so the areas remain candidate floodwater.</p>
-  </section>
-
-  <section class="section" aria-labelledby="context-title">
-    <div class="section-heading context-heading">
-      <div><span class="section-index">02 / Event context</span><h2 id="context-title">Storm Daniel<br>in Thessaly.</h2></div>
-      <div class="context-copy">
-        <p>In this report, we focus on an extreme flood event that occurred in Greece in 2023, specifically in the Thessaly region. The hazard was classified as a once-in-a-1000-year weather event (Storm “Daniel”) that hit the region from 5 to 7 September. Some areas received over 500 mm of rain within 10 hours, submerging villages and leaving hundreds of people in an emergency situation.</p>
-        <p>Special attention was given to Lake Karla reservoir because of an observation a week after the initial storm. According to the article by <a href="https://doi.org/10.3390/rs17101750" target="_blank" rel="noopener">Falaras et al. (2025)</a>, a failure in a Pineios River embankment on 12 September 2023 caused inundation in several areas around Lake Karla. Therefore, the Sentinel‑1 acquisition date was set to 13 September to try to spot this change.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="sequence-title">
-    <div class="section-heading">
-      <div><span class="section-index">03 / Observation sequence</span><h2 id="sequence-title">Satellite observations<br>through time.</h2></div>
-      <p>The assignments captured different moments in the event and covered different parts of Thessaly. This sequence gives the work a shared timeline that illuminates the evolution of the flood. The optical images of 31 August and 15 September were added for the interactive map, as a reference before the storm and a check after it.</p>
-    </div>
-    <div class="timeline" aria-label="Satellite observation timeline">
-      <div class="timepoint"><time datetime="2023-08-31">31 August</time><strong>Optical reference</strong><span>Sentinel‑2 image before the storm</span></div>
-      <div class="timepoint"><time datetime="2023-09-01">01 September</time><strong>Radar baseline</strong><span>Sentinel‑1 pre-event reference</span></div>
-      <div class="timepoint"><time datetime="2023-09-07">07 September</time><strong>Radar observation</strong><span>Sentinel‑1 geohumanitarian assignment</span></div>
-      <div class="timepoint"><time datetime="2023-09-10">10 September</time><strong>Optical scene</strong><span>Sentinel‑2B classification in western Thessaly</span></div>
-      <div class="timepoint"><time datetime="2023-09-13">13 September</time><strong>Radar response</strong><span>Sentinel‑1 post-event comparison</span></div>
-      <div class="timepoint"><time datetime="2023-09-15">15 September</time><strong>Optical check</strong><span>Sentinel‑2 image, partly under cloud and haze</span></div>
-    </div>
   </section>
 
   <section class="section" aria-labelledby="ratio-title">
