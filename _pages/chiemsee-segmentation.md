@@ -155,4 +155,3 @@ _styles: |
     <p>The exercise compared two segmentation workflows and selected settings according to the main objective: representing forest and vegetation areas effectively.</p>
   </footer>
 </article>
-
