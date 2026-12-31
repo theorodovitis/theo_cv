@@ -264,8 +264,6 @@ _styles: |
     </div>
   </section>
 
-
-
   <section class="section" id="experience" aria-labelledby="experience-title">
     <div class="section-heading">
       <div><div class="section-title-line"><p class="section-label">02</p><h2 id="experience-title">Experience</h2></div><p class="section-tagline">Work shaped by place.</p></div>
@@ -350,4 +348,3 @@ _styles: |
     <div class="contact-links"><a class="contact-link" href="mailto:theorodovitis@gmail.com">Email Theodoros <span aria-hidden="true">↗</span></a><a class="contact-link contact-link--quiet" href="https://github.com/theorodovitis" rel="noopener" target="_blank">GitHub profile <span aria-hidden="true">↗</span></a><a class="contact-link contact-link--quiet" href="https://www.linkedin.com/in/theo-rodovitis-0ab44321a/" rel="noopener" target="_blank">LinkedIn profile <span aria-hidden="true">↗</span></a></div>
   </section>
 </div>
-
